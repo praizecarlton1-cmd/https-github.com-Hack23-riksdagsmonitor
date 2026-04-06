@@ -2,10 +2,10 @@
   "pending_translations": [
     {
       "article_date": "2026-04-06",
-      "article_type": "committee-reports",
+      "article_type": "government-propositions",
       "source_languages": ["en", "sv"],
-      "pending_languages": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
-      "created": "2026-04-06T04:45:01Z"
+      "target_languages": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
+      "created_at": "2026-04-06T06:15:00Z"
     }
   ]
 }
