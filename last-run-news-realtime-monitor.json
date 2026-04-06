@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-04-06T10:44:00Z",
+  "lastRun": "2026-04-06T14:20:00Z",
   "articleDate": "2026-04-06",
-  "runId": "realtime-1029",
+  "runId": "realtime-1420",
   "documentsAnalyzed": 9,
-  "qualityScore": 7,
+  "qualityScore": 8,
   "outcome": "analysis-only-pr",
   "dataSource": "lookback-2026-04-02",
-  "reason": "Easter Monday — no new parliamentary activity; significance below article threshold",
+  "reason": "Easter Monday — no new parliamentary activity since April 2; all dok_ids already covered by earlier workflows",
   "dokIds": ["HD01FöU12","HD01JuU15","HD10428","HD11678","HD11679","HD11680","HD11681","HD11682","HD11683"]
 }
