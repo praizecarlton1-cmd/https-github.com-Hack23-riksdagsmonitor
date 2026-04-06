@@ -1,1 +1,11 @@
-{"workflow":"news-realtime-monitor","date":"2026-04-05","hhmm":"1212","documents_analyzed":5,"quality_score":8,"top_dok_ids":["HD03235","HD03228","HD03214","HD01FöU12","HD01JuU15"],"max_significance":7.0,"overall_risk":"MEDIUM-HIGH","outcome":"analysis-only-pr"}
+{
+  "lastRun": "2026-04-06T10:44:00Z",
+  "articleDate": "2026-04-06",
+  "runId": "realtime-1029",
+  "documentsAnalyzed": 9,
+  "qualityScore": 7,
+  "outcome": "analysis-only-pr",
+  "dataSource": "lookback-2026-04-02",
+  "reason": "Easter Monday — no new parliamentary activity; significance below article threshold",
+  "dokIds": ["HD01FöU12","HD01JuU15","HD10428","HD11678","HD11679","HD11680","HD11681","HD11682","HD11683"]
+}
