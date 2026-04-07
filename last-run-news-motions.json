@@ -1,12 +1,12 @@
 {
-  "date": "2026-04-06",
+  "date": "2026-04-07",
   "data_source_date": "2026-04-01",
   "documents_analyzed": 50,
   "articles_generated": 2,
   "languages": ["en", "sv"],
   "quality_score": 100,
-  "party_distribution": {"MP": 18, "C": 12, "S": 10, "V": 3, "other": 7},
-  "committee_distribution": {"UbU": 15, "CU": 8, "FiU": 5, "NU": 4, "SoU": 3, "SfU": 2, "MJU": 2, "JuU": 2, "KrU": 1, "UU": 1},
-  "key_propositions": ["prop. 2025/26:193", "prop. 2025/26:210", "prop. 2025/26:202"],
-  "timestamp": "2026-04-06T07:30:00Z"
+  "party_distribution": {"S": 10},
+  "committee_distribution": {"UbU": 5, "CU": 4, "MJU": 1},
+  "key_motions": ["mot. 2025/26:4011", "mot. 2025/26:4025", "mot. 2025/26:4009"],
+  "timestamp": "2026-04-07T07:25:00Z"
 }
