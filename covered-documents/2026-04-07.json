@@ -39,9 +39,14 @@
     "HD03235",
     "HD10429",
     "HD11684",
-    "HD11685"
+    "HD11685",
+    "HD024067",
+    "HD024068",
+    "HD024069",
+    "HD11686",
+    "HD10430"
   ],
-  "timestamp": "2026-04-07T10:38:00Z",
+  "timestamp": "2026-04-07T14:11:00Z",
   "workflows": [
     "news-committee-reports",
     "news-propositions",

@@ -1,15 +1,12 @@
 {
-  "lastRun": "2026-04-07T10:38:00Z",
+  "lastRun": "2026-04-07T14:11:00Z",
   "articleDate": "2026-04-07",
-  "runId": "realtime-1026",
-  "documentsAnalyzed": 4,
-  "qualityScore": 8,
-  "outcome": "breaking-article-pr",
+  "runId": "realtime-1411",
+  "documentsAnalyzed": 9,
+  "qualityScore": 7,
+  "outcome": "analysis-only-pr",
   "dataSource": "2026-04-07",
-  "reason": "HD03114 Strategic Export Controls proposition published today — HIGH significance (7/10). Also analyzed HD10429 (free speech IP), HD11684/HD11685 (SD foreign policy questions).",
-  "dokIds": ["HD03114", "HD10429", "HD11684", "HD11685"],
-  "articlesGenerated": [
-    "news/2026-04-07-breaking-strategisk-exportkontroll-2025-krigsmate-en.html",
-    "news/2026-04-07-breaking-strategisk-exportkontroll-2025-krigsmate-sv.html"
-  ]
+  "reason": "9 documents analyzed (5 new: HD024067-69 MP motions, HD11686 SD university question, HD10430 SD mosque interpellation + 4 already covered). Max significance 3/10 — no events reached MEDIUM/HIGH threshold for breaking news.",
+  "dokIds": ["HD03114", "HD10429", "HD11684", "HD11685", "HD024067", "HD024068", "HD024069", "HD11686", "HD10430"],
+  "articlesGenerated": []
 }
