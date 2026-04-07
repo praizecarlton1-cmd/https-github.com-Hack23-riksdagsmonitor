@@ -1,12 +1,12 @@
 {
-  "lastRun": "2026-04-07T14:11:00Z",
+  "lastRun": "2026-04-07T14:33:56Z",
   "articleDate": "2026-04-07",
-  "runId": "realtime-1411",
-  "documentsAnalyzed": 9,
-  "qualityScore": 7,
-  "outcome": "analysis-only-pr",
+  "runId": "realtime-1433",
+  "documentsAnalyzed": 0,
+  "qualityScore": 0,
+  "outcome": "noop",
   "dataSource": "2026-04-07",
-  "reason": "9 documents analyzed (5 new: HD024067-69 MP motions, HD11686 SD university question, HD10430 SD mosque interpellation + 4 already covered). Max significance 3/10 — no events reached MEDIUM/HIGH threshold for breaking news.",
-  "dokIds": ["HD03114", "HD10429", "HD11684", "HD11685", "HD024067", "HD024068", "HD024069", "HD11686", "HD10430"],
+  "reason": "All 5 today's documents (HD03114, HD11684, HD11685, HD10429, HD10430) already covered by realtime-1411 run 23 min ago. Max significance 3/10 (LOW). No new votes, betänkanden, or propositions since last run. Latest vote: 2026-03-04.",
+  "dokIds": [],
   "articlesGenerated": []
 }
