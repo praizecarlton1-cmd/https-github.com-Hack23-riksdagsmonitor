@@ -1,6 +1,6 @@
 {
-  "date": "2026-04-06",
-  "article_date": "2026-04-06",
+  "date": "2026-04-07",
+  "article_date": "2026-04-07",
   "data_source_date": "2026-04-01",
   "documents_analyzed": 4,
   "articles_generated": 2,
@@ -8,5 +8,5 @@
   "quality_score": 100,
   "dok_ids": ["HD03216", "HD03228", "HD03235", "HD03214"],
   "propositions_covered": ["HD03216", "HD03228", "HD03235", "HD03214", "HD03215", "HD03221", "HD03222", "HD03223", "HD03227", "HD03229"],
-  "timestamp": "2026-04-06T06:15:00Z"
+  "timestamp": "2026-04-07T06:15:00Z"
 }

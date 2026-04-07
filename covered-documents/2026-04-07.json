@@ -1,12 +1,13 @@
 {
   "date": "2026-04-07",
-  "covered_by": "news-committee-reports",
+  "covered_by": "news-committee-reports,news-propositions",
   "dok_ids": [
     "HD01JuU15", "HD01FöU12", "HD01FöU11", "HD01SoU16", "HD01SoU17",
     "HD01SfU18", "HD01MJU18", "HD01UU6", "HD01AU12", "HD01AU11",
     "HD01MJU30", "HD01KU38", "HD01JuU16", "HD01KU31", "HD01KrU10",
-    "HD01CU18", "HD01CU17", "HD01TU14", "HD01SoU18", "HD01NU17"
+    "HD01CU18", "HD01CU17", "HD01TU14", "HD01SoU18", "HD01NU17",
+    "HD03216", "HD03228", "HD03235", "HD03214"
   ],
-  "timestamp": "2026-04-07T04:31:00Z",
-  "workflows": ["news-committee-reports"]
+  "timestamp": "2026-04-07T06:15:00Z",
+  "workflows": ["news-committee-reports", "news-propositions"]
 }
