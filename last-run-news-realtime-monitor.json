@@ -1,11 +1,15 @@
 {
-  "lastRun": "2026-04-06T14:20:00Z",
-  "articleDate": "2026-04-06",
-  "runId": "realtime-1420",
-  "documentsAnalyzed": 9,
+  "lastRun": "2026-04-07T10:38:00Z",
+  "articleDate": "2026-04-07",
+  "runId": "realtime-1026",
+  "documentsAnalyzed": 4,
   "qualityScore": 8,
-  "outcome": "analysis-only-pr",
-  "dataSource": "lookback-2026-04-02",
-  "reason": "Easter Monday — no new parliamentary activity since April 2; all dok_ids already covered by earlier workflows",
-  "dokIds": ["HD01FöU12","HD01JuU15","HD10428","HD11678","HD11679","HD11680","HD11681","HD11682","HD11683"]
+  "outcome": "breaking-article-pr",
+  "dataSource": "2026-04-07",
+  "reason": "HD03114 Strategic Export Controls proposition published today — HIGH significance (7/10). Also analyzed HD10429 (free speech IP), HD11684/HD11685 (SD foreign policy questions).",
+  "dokIds": ["HD03114", "HD10429", "HD11684", "HD11685"],
+  "articlesGenerated": [
+    "news/2026-04-07-breaking-strategisk-exportkontroll-2025-krigsmate-en.html",
+    "news/2026-04-07-breaking-strategisk-exportkontroll-2025-krigsmate-sv.html"
+  ]
 }

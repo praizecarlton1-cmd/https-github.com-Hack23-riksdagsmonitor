@@ -1,6 +1,6 @@
 {
   "date": "2026-04-07",
-  "covered_by": "news-committee-reports,news-motions,news-propositions",
+  "covered_by": "news-committee-reports,news-propositions,news-motions,news-realtime-monitor",
   "dok_ids": [
     "HD01AU11",
     "HD01AU12",
@@ -32,15 +32,20 @@
     "HD024022",
     "HD024024",
     "HD024025",
+    "HD03114",
     "HD03214",
     "HD03216",
     "HD03228",
-    "HD03235"
+    "HD03235",
+    "HD10429",
+    "HD11684",
+    "HD11685"
   ],
-  "timestamp": "2026-04-07T06:15:00Z",
+  "timestamp": "2026-04-07T10:38:00Z",
   "workflows": [
     "news-committee-reports",
     "news-propositions",
-    "news-motions"
+    "news-motions",
+    "news-realtime-monitor"
   ]
 }
