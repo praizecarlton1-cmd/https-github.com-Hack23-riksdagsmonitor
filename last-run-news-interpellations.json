@@ -1,16 +1,18 @@
 {
-  "date": "2026-04-06",
+  "date": "2026-04-07",
   "article_type": "interpellation-debates",
   "documents_analyzed": 15,
   "languages_generated": ["en", "sv"],
   "quality_scores": {"en": 100, "sv": 100},
-  "word_counts": {"en": 3012, "sv": 2369},
+  "word_counts": {"en": 2932, "sv": 2013},
   "key_findings": [
-    "Infrastructure Minister Carlson (KD) faces 7 interpellations",
-    "S filed 13/15 interpellations",
-    "V filed 2/15 on disability rights",
-    "8 ministers targeted from M, KD, L"
+    "Infrastructure Minister Carlson (KD) targeted with 8 interpellations",
+    "S filed 13/15 interpellations across 8 ministers",
+    "V filed 2 on disability rights (Awad)",
+    "Lawen Redar (S) triple-filing to Justice, Labour, Finance",
+    "10 ministers targeted from M, KD, L",
+    "Regional transport cuts dominant theme"
   ],
-  "dok_ids_covered": ["HD10428","HD10427","HD10426","HD10425","HD10424","HD10423","HD10422","HD10421","HD10420","HD10419","HD10418","HD10417","HD10416","HD10415","HD10414","HD10413","HD10412","HD10411","HD10410","HD10409"],
-  "timestamp": "2026-04-06T07:03:00Z"
+  "dok_ids_covered": ["HD10428","HD10427","HD10426","HD10425","HD10424","HD10423","HD10422","HD10421","HD10420","HD10419","HD10418","HD10417","HD10416","HD10415","HD10414","HD10413","HD10412","HD10411"],
+  "timestamp": "2026-04-07T06:54:00Z"
 }
