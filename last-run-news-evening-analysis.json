@@ -1,11 +1,13 @@
 {
-  "date": "2026-04-06",
-  "article_date": "2026-04-06",
-  "articles_generated": ["en", "sv"],
+  "date": "2026-04-07",
+  "day_of_week": 2,
+  "article_type": "evening-analysis",
   "documents_analyzed": 9,
-  "key_topics": ["cybersecurity-center", "civilian-protection", "war-materiel", "deportation-rules", "criminal-care", "immigration-reception"],
-  "quality_score": 7,
+  "key_documents": ["HD03114","HD024069","HD024068","HD024067","HD11684","HD11685","HD11686","HD10430","HD10429"],
+  "themes": ["strategic-export-control","sd-immigration-agenda","mp-counter-motions","constitutional-free-speech","defence-modernization"],
+  "quality_score": 8,
   "coalition_risk": 4,
-  "data_sources": ["data.riksdagen.se", "g0v.se"],
-  "timestamp": "2026-04-06T18:30:00Z"
+  "languages": ["en","sv"],
+  "pr_branch": "news/content/2026-04-07/evening-analysis",
+  "timestamp": "2026-04-07T18:30:00Z"
 }
