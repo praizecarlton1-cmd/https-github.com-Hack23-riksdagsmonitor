@@ -1,13 +1,11 @@
 {
-  "date": "2026-04-07",
-  "day_of_week": 2,
-  "article_type": "evening-analysis",
-  "documents_analyzed": 9,
-  "key_documents": ["HD03114","HD024069","HD024068","HD024067","HD11684","HD11685","HD11686","HD10430","HD10429"],
-  "themes": ["strategic-export-control","sd-immigration-agenda","mp-counter-motions","constitutional-free-speech","defence-modernization"],
-  "quality_score": 8,
-  "coalition_risk": 4,
-  "languages": ["en","sv"],
-  "pr_branch": "news/content/2026-04-07/evening-analysis",
-  "timestamp": "2026-04-07T18:30:00Z"
+  "lastRun": "2026-04-08T18:00:00Z",
+  "articleDate": "2026-04-08",
+  "articlesGenerated": ["en", "sv"],
+  "documentsAnalyzed": 14,
+  "keyDokIds": ["HD01NU18", "HD03230", "HD03219", "HD024070", "HD024071", "HD024072", "HD11687", "HD11688", "HD11689", "HD11690", "HD11691", "HD11692", "HD11693", "HD11694"],
+  "leadStory": "Renewable energy permits (NU18/EU directive)",
+  "analysisConfidence": "MEDIUM-HIGH",
+  "analysisFiles": 8,
+  "prBranch": "news/content/2026-04-08/evening-analysis"
 }
