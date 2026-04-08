@@ -1,12 +1,11 @@
 {
-  "pendingTranslations": [
+  "pendingTranslation": [
     {
-      "articleDate": "2026-04-08",
-      "articleType": "interpellations",
-      "sourceLanguage": "en",
-      "targetLanguages": ["da","no","fi","de","fr","es","nl","ar","he","ja","ko","zh"],
-      "dispatchedAt": "2026-04-08T12:00:00Z",
-      "status": "dispatched"
+      "slug": "2026-04-08-opposition-motions",
+      "sourceLanguages": ["en", "sv"],
+      "targetLanguages": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
+      "articleType": "motions",
+      "createdAt": "2026-04-08T12:00:00Z"
     }
   ]
 }

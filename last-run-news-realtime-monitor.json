@@ -1,12 +1,14 @@
 {
-  "lastRun": "2026-04-07T14:33:56Z",
-  "articleDate": "2026-04-07",
-  "runId": "realtime-1433",
-  "documentsAnalyzed": 0,
-  "qualityScore": 0,
-  "outcome": "noop",
-  "dataSource": "2026-04-07",
-  "reason": "All 5 today's documents (HD03114, HD11684, HD11685, HD10429, HD10430) already covered by realtime-1411 run 23 min ago. Max significance 3/10 (LOW). No new votes, betänkanden, or propositions since last run. Latest vote: 2026-03-04.",
-  "dokIds": [],
-  "articlesGenerated": []
+  "lastRun": "2026-04-08T10:27:00Z",
+  "articleType": "realtime-1027",
+  "date": "2026-04-08",
+  "riksmote": "2025/26",
+  "outcome": "analysis-pr",
+  "documentsAnalyzed": 11,
+  "newDokIds": ["hd024070","hd03219","hd03230","hd11687","hd11688","hd11689","hd11690","hd11691","hd11692","hd11693","hd11694"],
+  "maxSignificance": 4,
+  "significanceLevel": "MEDIUM",
+  "breakingNewsGenerated": false,
+  "keyPatterns": ["SD defence cluster (3 questions to Jonson)", "S healthcare scrutiny (Hallengren)", "Lobby register legislative progress"],
+  "analysisDir": "analysis/daily/2026-04-08/realtime-1027"
 }
