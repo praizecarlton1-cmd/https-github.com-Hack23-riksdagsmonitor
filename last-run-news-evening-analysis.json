@@ -1,11 +1,22 @@
 {
-  "lastRun": "2026-04-08T18:00:00Z",
+  "lastRun": "2026-04-08T18:35:00Z",
   "articleDate": "2026-04-08",
-  "articlesGenerated": ["en", "sv"],
+  "dayOfWeek": "Wednesday",
+  "articleType": "evening-analysis",
+  "subfolder": "evening-analysis-2",
+  "runNumber": 2,
+  "articlesGenerated": false,
+  "articlesExisted": true,
+  "analysisGenerated": true,
   "documentsAnalyzed": 14,
-  "keyDokIds": ["HD01NU18", "HD03230", "HD03219", "HD024070", "HD024071", "HD024072", "HD11687", "HD11688", "HD11689", "HD11690", "HD11691", "HD11692", "HD11693", "HD11694"],
-  "leadStory": "Renewable energy permits (NU18/EU directive)",
-  "analysisConfidence": "MEDIUM-HIGH",
-  "analysisFiles": 8,
-  "prBranch": "news/content/2026-04-08/evening-analysis"
+  "documentBreakdown": {
+    "committeeReports": 1,
+    "governmentCommunications": 2,
+    "motions": 3,
+    "writtenQuestions": 8
+  },
+  "prBranch": "news/analysis/2026-04-08/evening-analysis-2",
+  "keyDocuments": ["HD01NU18", "HD03219", "HD03230", "HD024070", "HD024071", "HD024072"],
+  "keyTopics": ["Renewables Directive", "Dental care audit", "Species protection", "Sida humanitarian aid", "Defense privatization", "Lobby register"],
+  "contextNotes": "Spring Budget 2026 presented Apr 7; NATO FM meeting announced May 21-22; articles existed from 18:00 UTC run"
 }
