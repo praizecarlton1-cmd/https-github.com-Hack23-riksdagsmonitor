@@ -31,6 +31,22 @@
       "HD11692",
       "HD11693",
       "HD11694"
+    ],
+    "realtime-1451": [
+      "HD01NU18",
+      "HD03219",
+      "HD03230",
+      "HD024070",
+      "HD024071",
+      "HD024072",
+      "HD11687",
+      "HD11688",
+      "HD11689",
+      "HD11690",
+      "HD11691",
+      "HD11692",
+      "HD11693",
+      "HD11694"
     ]
   },
   "workflows": {
@@ -53,6 +69,13 @@
       "articles": [],
       "outcome": "analysis-only-pr",
       "maxSignificance": 5.5
+    },
+    "realtime-1451": {
+      "timestamp": "2026-04-08T14:51:00Z",
+      "articles": [],
+      "outcome": "noop-duplicate-data",
+      "maxSignificance": 1.0,
+      "note": "Same 14 docs as realtime-1433. No new activity."
     }
   },
   "interpellations": {
