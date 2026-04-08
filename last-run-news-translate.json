@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-04-07T17:30:00Z",
-  "articleDate": "2026-04-07",
-  "articlesTranslated": ["breaking-strategisk-exportkontroll-2025-krigsmate", "committee-reports", "government-propositions"],
+  "lastRun": "2026-04-08T10:48:00Z",
+  "articleDate": "2026-04-08",
+  "articlesTranslated": ["committee-reports", "government-propositions"],
   "languagesGenerated": ["da","no","fi","de","fr","es","nl","ar","he","ja","ko","zh"],
-  "qualityScores": {"min": 93, "max": 100, "avg": 98},
-  "deferred": ["interpellation-debates", "opposition-motions"],
-  "analysisImproved": ["analysis/daily/2026-04-07/propositions/swot-analysis.md"],
+  "qualityScores": {"min": 85, "max": 100, "avg": 96},
+  "deferred": ["interpellation-debates"],
+  "analysisImproved": ["analysis/daily/2026-04-08/propositions/classification-results.md", "analysis/daily/2026-04-08/committeeReports/classification-results.md"],
   "batchLimit": 2,
-  "status": "partial-success",
+  "status": "success",
   "htmlhintErrors": 0,
   "filesGenerated": 24,
-  "prBranch": "news/translate/2026-04-07/breaking-propositions"
+  "prBranch": "news/translate/2026-04-08/committee-reports-propositions"
 }
