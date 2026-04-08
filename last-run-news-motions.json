@@ -1,14 +1,20 @@
 {
-  "lastRun": "2026-04-08T12:00:00Z",
-  "dataDate": "2026-04-07",
+  "lastRun": "2026-04-08T10:45:00Z",
+  "dataDate": "2026-04-08",
   "articlesGenerated": 2,
   "languages": ["en", "sv"],
   "articleType": "motions",
-  "documentsAnalyzed": 10,
-  "freshDocuments": 3,
-  "freshDokIds": ["HD024067", "HD024068", "HD024069"],
-  "qualityScores": {"en": 100, "sv": 94},
-  "parties": ["MP", "S"],
-  "committees": ["CU", "MJU", "UbU"],
-  "articleSlug": "2026-04-08-opposition-motions"
+  "documentsAnalyzed": 30,
+  "freshDocuments": 1,
+  "freshDokIds": ["HD024070"],
+  "qualityScores": {"en": 100, "sv": 96},
+  "parties": ["C", "S", "MP", "V", "SD"],
+  "committees": ["UU", "CU", "MJU", "UbU", "FiU", "NU", "JuU", "SoU", "KrU"],
+  "articleSlug": "2026-04-08-opposition-motions",
+  "keyFindings": [
+    "Centerpartiet leverages Riksrevisionen audit on Sida humanitarian aid",
+    "3-party front (S, C, MP) on education reform and cash payment",
+    "MP most active party with 4 motions across 4 committees",
+    "SD near-absent from coordination (only 1 motion)"
+  ]
 }
