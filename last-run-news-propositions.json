@@ -1,12 +1,20 @@
 {
-  "date": "2026-04-07",
-  "article_date": "2026-04-07",
-  "data_source_date": "2026-04-01",
-  "documents_analyzed": 4,
-  "articles_generated": 2,
-  "languages": ["en", "sv"],
-  "quality_score": 100,
-  "dok_ids": ["HD03216", "HD03228", "HD03235", "HD03214"],
-  "propositions_covered": ["HD03216", "HD03228", "HD03235", "HD03214", "HD03215", "HD03221", "HD03222", "HD03223", "HD03227", "HD03229"],
-  "timestamp": "2026-04-07T06:15:00Z"
+  "lastRunDate": "2026-04-08",
+  "dataDate": "2026-04-08",
+  "riksmote": "2025/26",
+  "articlesGenerated": ["en", "sv"],
+  "analysisDirectory": "analysis/daily/2026-04-08/propositions",
+  "newDocuments": ["HD03114"],
+  "allDocumentsAnalyzed": ["HD03114", "HD03216", "HD03228", "HD03235", "HD03221", "HD03229", "HD03223", "HD03214", "HD03215", "HD03222"],
+  "significanceScore": 6,
+  "keyFindings": [
+    "Skr. 2025/26:114: First post-NATO export control report",
+    "Three coordinated policy clusters: defence, crime, social",
+    "HD03114 elevated from 1/10 to 6/10 significance via AI"
+  ],
+  "qualityScores": {
+    "en": 100,
+    "sv": 100
+  },
+  "prBranch": "news/propositions-2026-04-08"
 }
