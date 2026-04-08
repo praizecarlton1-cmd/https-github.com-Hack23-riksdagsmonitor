@@ -1,34 +1,11 @@
 {
   "date": "2026-04-08",
+  "coveredDokIds": {
+    "motions": ["HD024067", "HD024068", "HD024069", "HD024025", "HD024024", "HD024019", "HD024020", "HD024009", "HD024008", "HD024010"],
+    "propositions": ["HD01212"]
+  },
   "workflows": {
-    "propositions": {
-      "dok_ids": [
-        "HD03114",
-        "HD03216",
-        "HD03228",
-        "HD03235",
-        "HD03221",
-        "HD03229",
-        "HD03223",
-        "HD03214",
-        "HD03215",
-        "HD03222"
-      ],
-      "newDokIds": [
-        "HD03114"
-      ],
-      "timestamp": "2026-04-08T12:00:00Z"
-    },
-    "interpellations": {
-      "dok_ids": [
-        "HD10429",
-        "HD10430"
-      ],
-      "newDokIds": [
-        "HD10429",
-        "HD10430"
-      ],
-      "timestamp": "2026-04-08T07:10:00Z"
-    }
+    "motions": {"timestamp": "2026-04-08T12:00:00Z", "articles": ["en", "sv"]},
+    "propositions": {"timestamp": "2026-04-08T06:00:00Z", "articles": ["en", "sv"]}
   }
 }

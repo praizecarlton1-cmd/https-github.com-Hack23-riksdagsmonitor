@@ -1,12 +1,14 @@
 {
-  "date": "2026-04-07",
-  "data_source_date": "2026-04-01",
-  "documents_analyzed": 50,
-  "articles_generated": 2,
+  "lastRun": "2026-04-08T12:00:00Z",
+  "dataDate": "2026-04-07",
+  "articlesGenerated": 2,
   "languages": ["en", "sv"],
-  "quality_score": 100,
-  "party_distribution": {"S": 10},
-  "committee_distribution": {"UbU": 5, "CU": 4, "MJU": 1},
-  "key_motions": ["mot. 2025/26:4011", "mot. 2025/26:4025", "mot. 2025/26:4009"],
-  "timestamp": "2026-04-07T07:25:00Z"
+  "articleType": "motions",
+  "documentsAnalyzed": 10,
+  "freshDocuments": 3,
+  "freshDokIds": ["HD024067", "HD024068", "HD024069"],
+  "qualityScores": {"en": 100, "sv": 94},
+  "parties": ["MP", "S"],
+  "committees": ["CU", "MJU", "UbU"],
+  "articleSlug": "2026-04-08-opposition-motions"
 }
