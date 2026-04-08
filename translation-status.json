@@ -1,11 +1,11 @@
 {
   "pendingTranslation": [
     {
-      "date": "2026-04-08",
-      "type": "government-propositions",
-      "sourceLang": "en",
-      "generated": ["en", "sv"],
-      "needed": ["da", "nb", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"]
+      "articleDate": "2026-04-08",
+      "articleType": "interpellations",
+      "sourceLanguage": "en",
+      "generatedLanguages": ["en", "sv"],
+      "needsTranslation": ["da", "nb", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"]
     }
   ]
 }

@@ -2,9 +2,33 @@
   "date": "2026-04-08",
   "workflows": {
     "propositions": {
-      "dok_ids": ["HD03114", "HD03216", "HD03228", "HD03235", "HD03221", "HD03229", "HD03223", "HD03214", "HD03215", "HD03222"],
-      "newDokIds": ["HD03114"],
+      "dok_ids": [
+        "HD03114",
+        "HD03216",
+        "HD03228",
+        "HD03235",
+        "HD03221",
+        "HD03229",
+        "HD03223",
+        "HD03214",
+        "HD03215",
+        "HD03222"
+      ],
+      "newDokIds": [
+        "HD03114"
+      ],
       "timestamp": "2026-04-08T12:00:00Z"
+    },
+    "interpellations": {
+      "dok_ids": [
+        "HD10429",
+        "HD10430"
+      ],
+      "newDokIds": [
+        "HD10429",
+        "HD10430"
+      ],
+      "timestamp": "2026-04-08T07:10:00Z"
     }
   }
 }
