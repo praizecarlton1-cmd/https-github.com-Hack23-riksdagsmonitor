@@ -1,12 +1,14 @@
 {
-  "lastRun": "2026-04-08T11:46:00Z",
+  "lastRun": "2026-04-08T14:33:00Z",
   "articleDate": "2026-04-08",
-  "runId": "realtime-1146",
-  "outcome": "analysis-only-pr",
-  "documentsAnalyzed": 12,
-  "maxSignificance": 5,
+  "hhmm": "1433",
+  "documentsAnalyzed": 14,
+  "maxSignificance": 5.5,
+  "maxSignificanceDoc": "HD11690",
   "breakingThresholdMet": false,
-  "keyDocuments": ["HD01NU18", "HD03230", "HD03219", "HD11690", "HD11692"],
-  "themes": ["energy-reform", "sd-defense-questions", "species-protection"],
-  "filesCommitted": 33
+  "articlesGenerated": 0,
+  "outcome": "analysis-only-pr",
+  "analysisDir": "analysis/daily/2026-04-08/realtime-1433",
+  "keyThemes": ["SD defense pressure cluster", "renewable energy permitting", "species protection compensation", "lobby register"],
+  "branch": "news/realtime-monitor-2026-04-08-1433"
 }

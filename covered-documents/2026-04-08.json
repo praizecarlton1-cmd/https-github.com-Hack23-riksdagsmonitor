@@ -15,24 +15,68 @@
     ],
     "propositions": [
       "HD01212"
+    ],
+    "realtime-1433": [
+      "HD01NU18",
+      "HD03230",
+      "HD03219",
+      "HD024070",
+      "HD024071",
+      "HD024072",
+      "HD11687",
+      "HD11688",
+      "HD11689",
+      "HD11690",
+      "HD11691",
+      "HD11692",
+      "HD11693",
+      "HD11694"
     ]
   },
   "workflows": {
     "motions": {
       "timestamp": "2026-04-08T10:45:00Z",
-      "articles": ["en", "sv"]
+      "articles": [
+        "en",
+        "sv"
+      ]
     },
     "propositions": {
       "timestamp": "2026-04-08T06:00:00Z",
-      "articles": ["en", "sv"]
+      "articles": [
+        "en",
+        "sv"
+      ]
+    },
+    "realtime-1433": {
+      "timestamp": "2026-04-08T14:33:00Z",
+      "articles": [],
+      "outcome": "analysis-only-pr",
+      "maxSignificance": 5.5
     }
   },
   "interpellations": {
     "dokIds": [
-      "HD10411", "HD10412", "HD10413", "HD10414", "HD10415",
-      "HD10416", "HD10417", "HD10418", "HD10419", "HD10420",
-      "HD10421", "HD10422", "HD10423", "HD10424", "HD10425",
-      "HD10426", "HD10427", "HD10428", "HD10429", "HD10430"
+      "HD10411",
+      "HD10412",
+      "HD10413",
+      "HD10414",
+      "HD10415",
+      "HD10416",
+      "HD10417",
+      "HD10418",
+      "HD10419",
+      "HD10420",
+      "HD10421",
+      "HD10422",
+      "HD10423",
+      "HD10424",
+      "HD10425",
+      "HD10426",
+      "HD10427",
+      "HD10428",
+      "HD10429",
+      "HD10430"
     ],
     "timestamp": "2026-04-08T12:00:00Z"
   }
