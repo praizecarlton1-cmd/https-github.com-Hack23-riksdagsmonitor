@@ -1,5 +1,13 @@
 {
   "date": "2026-04-09",
-  "propositions": ["GZ0342"],
-  "interpellations": ["HD10416","HD10417","HD10418","HD10419","HD10420","HD10421","HD10422","HD10423","HD10424","HD10425","HD10426","HD10427","HD10428","HD10429","HD10430"]
+  "workflows": {
+    "propositions": {
+      "dok_ids": ["HD02150", "HD02151"],
+      "timestamp": "2026-04-09T06:00:00Z"
+    },
+    "motions": {
+      "dok_ids": ["HD024070", "HD024071", "HD024072"],
+      "timestamp": "2026-04-09T12:00:00Z"
+    }
+  }
 }

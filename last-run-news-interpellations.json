@@ -1,12 +1,12 @@
 {
-  "last_run": "2026-04-09T12:00:00Z",
-  "article_date": "2026-04-09",
-  "article_type": "interpellations",
-  "documents_analyzed": ["HD10416","HD10417","HD10418","HD10419","HD10420","HD10421","HD10422","HD10423","HD10424","HD10425","HD10426","HD10427","HD10428","HD10429","HD10430"],
-  "new_documents": ["HD10429","HD10430"],
-  "significance": "HIGH",
-  "quality_score": 100,
-  "articles_generated": ["news/2026-04-09-interpellation-debates-en.html","news/2026-04-09-interpellation-debates-sv.html"],
-  "key_finding": "SD challenges coalition partners M and KD on prop 133 free speech and mosque hate preaching",
-  "pr_created": true
+  "lastRun": "2026-04-08T12:00:00Z",
+  "date": "2026-04-08",
+  "articlesGenerated": 2,
+  "languages": ["en", "sv"],
+  "translationDispatched": true,
+  "dokIds": ["HD10411","HD10412","HD10413","HD10414","HD10415","HD10416","HD10417","HD10418","HD10419","HD10420","HD10421","HD10422","HD10423","HD10424","HD10425","HD10426","HD10427","HD10428","HD10429","HD10430"],
+  "newDokIds": ["HD10429", "HD10430"],
+  "qualityScore": 79,
+  "analysisDepth": "deep",
+  "keyFindings": "SD challenges coalition partners Forssmed (KD) and Strömmer (M) on mosque extremism and assembly rights"
 }
