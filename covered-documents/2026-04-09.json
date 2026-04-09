@@ -1,12 +1,60 @@
 {
   "date": "2026-04-09",
   "coveredDocuments": {
-    "propositions": ["HD03220", "HD03218", "HD03217"],
-    "motions": ["HD024073", "HD024074"],
-    "committee-reports": ["HD01SfU16", "HD01TU15", "HD01UbU31", "HD01FöU8", "HD01CU23"],
-    "written-questions": ["HD11695"],
-    "realtime-1029": ["HD01SfU16", "HD01FöU8", "HD01TU15", "HD01UbU31", "HD11695"],
-    "realtime-1436": ["HD03220", "HD03218", "HD03217", "HD024073", "HD024074", "HD01CU23", "HD01SfU16", "HD01FöU8", "HD01TU15", "HD01UbU31", "HD11695"]
+    "propositions": [
+      "HD03220",
+      "HD03218",
+      "HD03217"
+    ],
+    "motions": [
+      "HD024073",
+      "HD024074"
+    ],
+    "committee-reports": [
+      "HD01SfU16",
+      "HD01TU15",
+      "HD01UbU31",
+      "HD01F\u00f6U8",
+      "HD01CU23"
+    ],
+    "written-questions": [
+      "HD11695"
+    ],
+    "realtime-1029": [
+      "HD01SfU16",
+      "HD01F\u00f6U8",
+      "HD01TU15",
+      "HD01UbU31",
+      "HD11695"
+    ],
+    "realtime-1436": [
+      "HD03220",
+      "HD03218",
+      "HD03217",
+      "HD024073",
+      "HD024074",
+      "HD01CU23",
+      "HD01SfU16",
+      "HD01F\u00f6U8",
+      "HD01TU15",
+      "HD01UbU31",
+      "HD11695"
+    ]
   },
-  "lastUpdated": "2026-04-09T14:50:00Z"
+  "lastUpdated": "2026-04-09T14:50:00Z",
+  "covered_dok_ids": {
+    "HD03220": "evening-analysis",
+    "HD03218": "evening-analysis",
+    "HD03217": "evening-analysis",
+    "HD01UU6": "evening-analysis",
+    "HD01SfU16": "evening-analysis",
+    "HD01TU15": "evening-analysis",
+    "HD01F\u00f6U8": "evening-analysis",
+    "HD01UbU31": "evening-analysis",
+    "HD01CU23": "evening-analysis",
+    "HD024073": "evening-analysis",
+    "HD024074": "evening-analysis",
+    "HD11695": "evening-analysis"
+  },
+  "last_updated": "2026-04-09T18:35:13.615093Z"
 }

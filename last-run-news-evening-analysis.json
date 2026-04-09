@@ -1,22 +1,19 @@
 {
-  "lastRun": "2026-04-08T18:35:00Z",
-  "articleDate": "2026-04-08",
-  "dayOfWeek": "Wednesday",
-  "articleType": "evening-analysis",
-  "subfolder": "evening-analysis-2",
-  "runNumber": 2,
-  "articlesGenerated": false,
-  "articlesExisted": true,
-  "analysisGenerated": true,
-  "documentsAnalyzed": 14,
-  "documentBreakdown": {
-    "committeeReports": 1,
-    "governmentCommunications": 2,
-    "motions": 3,
-    "writtenQuestions": 8
-  },
-  "prBranch": "news/analysis/2026-04-08/evening-analysis-2",
-  "keyDocuments": ["HD01NU18", "HD03219", "HD03230", "HD024070", "HD024071", "HD024072"],
-  "keyTopics": ["Renewables Directive", "Dental care audit", "Species protection", "Sida humanitarian aid", "Defense privatization", "Lobby register"],
-  "contextNotes": "Spring Budget 2026 presented Apr 7; NATO FM meeting announced May 21-22; articles existed from 18:00 UTC run"
+  "date": "2026-04-09",
+  "article_type": "evening-analysis",
+  "status": "completed",
+  "timestamp": "2026-04-09T18:35:13.614782Z",
+  "documents_analyzed": 12,
+  "articles_generated": [
+    "en",
+    "sv"
+  ],
+  "top_stories": [
+    "NATO forward presence in Finland (Prop. 2025/26:220)",
+    "Doubled criminal penalties (Prop. 2025/26:218)",
+    "Civil servant accountability (Prop. 2025/26:217)"
+  ],
+  "analysis_artifacts": 33,
+  "html_validation": "passed",
+  "quality_score": 76
 }
