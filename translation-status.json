@@ -1,10 +1,12 @@
 {
-  "pendingTranslation": [
+  "pending_translations": [
     {
-      "articleSlug": "2026-04-08-opposition-motions",
-      "sourceLanguages": ["en", "sv"],
-      "targetLanguages": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
-      "createdAt": "2026-04-08T10:45:00Z"
+      "source": "news/2026-04-09-interpellation-debates-en.html",
+      "date": "2026-04-09",
+      "type": "interpellations",
+      "languages": ["da","no","fi","de","fr","es","nl","ar","he","ja","ko","zh"],
+      "dispatched": true,
+      "dispatched_at": "2026-04-09T12:00:00Z"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "date": "2026-04-09",
-  "workflow": "news-propositions",
-  "documents": ["HD03219", "HD03230"],
-  "articleType": "propositions",
-  "languages": ["en", "sv"]
+  "propositions": ["GZ0342"],
+  "interpellations": ["HD10416","HD10417","HD10418","HD10419","HD10420","HD10421","HD10422","HD10423","HD10424","HD10425","HD10426","HD10427","HD10428","HD10429","HD10430"]
 }
