@@ -1,15 +1,15 @@
 {
-  "lastRun": "2026-04-09T13:00:00Z",
+  "lastRun": "2026-04-09T17:30:00Z",
   "articleDate": "2026-04-09",
-  "articlesTranslated": ["government-propositions", "interpellation-debates", "opposition-motions"],
+  "articlesTranslated": ["breaking-svenskt-bidrag-till-natos-framskjutna-nr"],
   "languagesGenerated": ["da","no","fi","de","fr","es","nl","ar","he","ja","ko","zh"],
-  "qualityScores": {"min": 85, "max": 100, "avg": 95},
+  "qualityScores": {"min": 90, "max": 100, "avg": 95},
   "deferred": [],
-  "analysisImproved": ["analysis/daily/2026-04-09/motions/significance-scoring.md", "analysis/daily/2026-04-09/motions/classification-results.md"],
+  "analysisImproved": ["analysis/daily/2026-04-09/propositions/significance-scoring.md"],
   "batchLimit": 2,
   "status": "success",
   "htmlhintErrors": 0,
   "filesGenerated": 12,
-  "prBranch": "news/translate/2026-04-09/opposition-motions",
-  "notes": "Translated opposition-motions (12 langs). All 4 article types for 2026-04-09 now fully translated."
+  "prBranch": "news/translate/2026-04-09/breaking-news",
+  "notes": "Translated breaking NATO article (12 langs). All 5 article types for 2026-04-09 now fully translated."
 }
