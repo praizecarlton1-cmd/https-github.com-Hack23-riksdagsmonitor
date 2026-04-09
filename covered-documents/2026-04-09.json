@@ -1,8 +1,7 @@
 {
   "date": "2026-04-09",
-  "committee-reports": {
-    "dokIds": ["HD01NU18", "HD01FöU12", "HD01UU6", "HD01AU11", "HD01MJU30", "HD01SoU16", "HD01SoU17", "HD01SfU18", "HD01MJU18", "HD01FöU11", "HD01JuU15", "HD01JuU16", "HD01KU31", "HD01KU38", "HD01KrU10", "HD01CU18", "HD01CU17", "HD01NU17", "HD01AU12", "HD01SoU37"],
-    "count": 20,
-    "generatedAt": "2026-04-09T12:00:00Z"
-  }
+  "workflow": "news-propositions",
+  "documents": ["HD03219", "HD03230"],
+  "articleType": "propositions",
+  "languages": ["en", "sv"]
 }

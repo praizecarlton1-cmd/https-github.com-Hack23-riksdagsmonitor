@@ -1,20 +1,9 @@
 {
-  "lastRunDate": "2026-04-08",
-  "dataDate": "2026-04-08",
-  "riksmote": "2025/26",
+  "lastRunDate": "2026-04-09",
+  "lastRunTimestamp": "2026-04-09T09:30:00Z",
   "articlesGenerated": ["en", "sv"],
-  "analysisDirectory": "analysis/daily/2026-04-08/propositions",
-  "newDocuments": ["HD03114"],
-  "allDocumentsAnalyzed": ["HD03114", "HD03216", "HD03228", "HD03235", "HD03221", "HD03229", "HD03223", "HD03214", "HD03215", "HD03222"],
-  "significanceScore": 6,
-  "keyFindings": [
-    "Skr. 2025/26:114: First post-NATO export control report",
-    "Three coordinated policy clusters: defence, crime, social",
-    "HD03114 elevated from 1/10 to 6/10 significance via AI"
-  ],
-  "qualityScores": {
-    "en": 100,
-    "sv": 100
-  },
-  "prBranch": "news/propositions-2026-04-08"
+  "documentsAnalyzed": ["HD03219", "HD03230"],
+  "qualityScore": 100,
+  "leadStory": "Prop. 2025/26:230 - Species protection compensation after Tjäderspelet ruling",
+  "prBranch": "news/content/2026-04-09/propositions"
 }
