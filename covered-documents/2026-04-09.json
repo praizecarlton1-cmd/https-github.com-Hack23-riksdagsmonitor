@@ -1,31 +1,12 @@
 {
   "date": "2026-04-09",
-  "workflows": {
-    "propositions": {
-      "dok_ids": [
-        "HD02150",
-        "HD02151"
-      ],
-      "timestamp": "2026-04-09T06:00:00Z"
-    },
-    "motions": {
-      "dok_ids": [
-        "HD024070",
-        "HD024071",
-        "HD024072"
-      ],
-      "timestamp": "2026-04-09T12:00:00Z"
-    },
-    "realtime-1029": {
-      "dok_ids": [
-        "HD01SfU16",
-        "HD01FoU8",
-        "HD01TU15",
-        "HD01UbU31",
-        "HD11695"
-      ],
-      "result": "analysis-only-pr",
-      "timestamp": "2026-04-09T10:42:00Z"
-    }
-  }
+  "coveredDocuments": {
+    "propositions": ["HD03220", "HD03218", "HD03217"],
+    "motions": ["HD024073", "HD024074"],
+    "committee-reports": ["HD01SfU16", "HD01TU15", "HD01UbU31", "HD01FöU8", "HD01CU23"],
+    "written-questions": ["HD11695"],
+    "realtime-1029": ["HD01SfU16", "HD01FöU8", "HD01TU15", "HD01UbU31", "HD11695"],
+    "realtime-1436": ["HD03220", "HD03218", "HD03217", "HD024073", "HD024074", "HD01CU23", "HD01SfU16", "HD01FöU8", "HD01TU15", "HD01UbU31", "HD11695"]
+  },
+  "lastUpdated": "2026-04-09T14:50:00Z"
 }

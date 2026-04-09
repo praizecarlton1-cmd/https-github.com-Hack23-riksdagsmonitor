@@ -1,17 +1,14 @@
 {
   "date": "2026-04-09",
-  "hhmm": "1029",
-  "workflow": "realtime-monitor",
-  "result": "analysis-only-pr",
-  "documents_analyzed": 5,
-  "max_significance": 5.5,
-  "breaking_threshold_met": false,
-  "dok_ids": [
-    "HD01SfU16",
-    "HD01FoU8",
-    "HD01TU15",
-    "HD01UbU31",
-    "HD11695"
-  ],
-  "timestamp": "2026-04-09T10:42:00Z"
+  "runId": "realtime-1436",
+  "timestamp": "2026-04-09T14:36:00Z",
+  "documentsAnalyzed": 11,
+  "significanceScore": 7.0,
+  "significanceLevel": "MEDIUM-HIGH",
+  "riskLevel": "MEDIUM",
+  "articlesGenerated": ["breaking-en", "breaking-sv"],
+  "result": "article-pr",
+  "keyDocuments": ["HD03220", "HD03218", "HD03217", "HD024073", "HD024074", "HD01CU23"],
+  "previousRunToday": "realtime-1029",
+  "topFinding": "Triple government proposition offensive: NATO eFP Finland deployment, doubled criminal penalties, expanded official accountability"
 }
