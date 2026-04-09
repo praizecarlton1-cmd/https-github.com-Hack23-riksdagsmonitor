@@ -1,15 +1,15 @@
 {
-  "lastRun": "2026-04-09T11:29:00Z",
+  "lastRun": "2026-04-09T13:00:00Z",
   "articleDate": "2026-04-09",
-  "articlesTranslated": ["government-propositions", "interpellation-debates"],
+  "articlesTranslated": ["government-propositions", "interpellation-debates", "opposition-motions"],
   "languagesGenerated": ["da","no","fi","de","fr","es","nl","ar","he","ja","ko","zh"],
-  "qualityScores": {"min": 85, "max": 98, "avg": 92},
-  "deferred": ["opposition-motions"],
-  "analysisImproved": ["analysis/daily/2026-04-09/propositions/synthesis-summary.md", "analysis/daily/2026-04-09/interpellations/significance-scoring.md"],
+  "qualityScores": {"min": 85, "max": 100, "avg": 95},
+  "deferred": [],
+  "analysisImproved": ["analysis/daily/2026-04-09/motions/significance-scoring.md", "analysis/daily/2026-04-09/motions/classification-results.md"],
   "batchLimit": 2,
   "status": "success",
   "htmlhintErrors": 0,
-  "filesGenerated": 24,
-  "prBranch": "news/translate/2026-04-09/propositions-interpellations",
-  "notes": "Translated government-propositions and interpellation-debates. Opposition-motions deferred to next run (batch limit 2)."
+  "filesGenerated": 12,
+  "prBranch": "news/translate/2026-04-09/opposition-motions",
+  "notes": "Translated opposition-motions (12 langs). All 4 article types for 2026-04-09 now fully translated."
 }
