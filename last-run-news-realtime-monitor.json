@@ -1,15 +1,17 @@
 {
-  "lastRun": "2026-04-08T14:51:00Z",
-  "articleDate": "2026-04-08",
-  "hhmm": "1451",
-  "documentsAnalyzed": 14,
-  "maxSignificance": 1.0,
-  "maxSignificanceDoc": "HD03219",
-  "breakingThresholdMet": false,
-  "articlesGenerated": 0,
-  "outcome": "noop-duplicate-data",
-  "analysisDir": "analysis/daily/2026-04-08/realtime-1451",
-  "keyThemes": ["SD defense pressure cluster", "renewable energy permitting", "species protection compensation", "lobby register"],
-  "branch": null,
-  "note": "All 14 documents identical to realtime-1433 run (18 min earlier). No new parliamentary activity. Stubs cleaned up to avoid duplicate commits."
+  "date": "2026-04-09",
+  "hhmm": "1029",
+  "workflow": "realtime-monitor",
+  "result": "analysis-only-pr",
+  "documents_analyzed": 5,
+  "max_significance": 5.5,
+  "breaking_threshold_met": false,
+  "dok_ids": [
+    "HD01SfU16",
+    "HD01FoU8",
+    "HD01TU15",
+    "HD01UbU31",
+    "HD11695"
+  ],
+  "timestamp": "2026-04-09T10:42:00Z"
 }
