@@ -48,11 +48,16 @@
       "HD11702"
     ]
   },
-  "lastUpdated": "2026-04-10T14:24:00.000Z",
+  "lastUpdated": "2026-04-10T17:20:00.000Z",
   "propositions": [
     "HD03217",
     "HD03218",
-    "HD03220"
+    "HD03220",
+    "HD03214",
+    "HD03216",
+    "HD03228",
+    "HD03235",
+    "HD03114"
   ],
   "covered_dok_ids": {
     "HD01UU6": "committee-reports",
@@ -97,7 +102,12 @@
     "HD11702": "written-questions",
     "HD03217": "propositions",
     "HD03218": "propositions",
-    "HD03220": "propositions"
+    "HD03220": "propositions",
+    "HD03214": "propositions",
+    "HD03216": "propositions",
+    "HD03228": "propositions",
+    "HD03235": "propositions",
+    "HD03114": "propositions"
   },
-  "last_updated": "2026-04-10T14:24:00.000Z"
+  "last_updated": "2026-04-10T17:20:00.000Z"
 }
