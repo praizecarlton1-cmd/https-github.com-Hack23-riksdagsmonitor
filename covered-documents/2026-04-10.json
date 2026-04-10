@@ -27,5 +27,10 @@
     "HD01NU18": "committee-reports",
     "HD01JuU15": "committee-reports"
   },
-  "last_updated": "2026-04-10T04:48:44Z"
+  "last_updated": "2026-04-10T04:48:44Z",
+  "propositions": [
+    "HD03217",
+    "HD03218",
+    "HD03220"
+  ]
 }

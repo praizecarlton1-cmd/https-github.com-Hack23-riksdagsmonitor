@@ -1,48 +1,13 @@
 {
   "pendingTranslation": [
     {
-      "articleSlug": "2026-04-08-opposition-motions",
-      "sourceLanguages": [
-        "en",
-        "sv"
-      ],
-      "targetLanguages": [
-        "da",
-        "no",
-        "fi",
-        "de",
-        "fr",
-        "es",
-        "nl",
-        "ar",
-        "he",
-        "ja",
-        "ko",
-        "zh"
-      ],
-      "createdAt": "2026-04-08T10:45:00Z"
-    },
-    {
-      "articleSlug": "2026-04-10-committee-reports",
-      "sourceLanguages": [
-        "en",
-        "sv"
-      ],
-      "targetLanguages": [
-        "da",
-        "no",
-        "fi",
-        "de",
-        "fr",
-        "es",
-        "nl",
-        "ar",
-        "he",
-        "ja",
-        "ko",
-        "zh"
-      ],
-      "createdAt": "2026-04-10T04:48:44Z"
+      "articleDate": "2026-04-10",
+      "articleType": "government-propositions",
+      "sourceLanguages": ["en", "sv"],
+      "targetLanguages": ["da", "nb", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
+      "addedAt": "2026-04-10T05:30:00Z",
+      "branchName": "news/content/2026-04-10/propositions"
     }
-  ]
+  ],
+  "lastUpdated": "2026-04-10T05:30:00Z"
 }

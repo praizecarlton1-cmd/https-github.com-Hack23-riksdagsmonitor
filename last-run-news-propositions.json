@@ -1,9 +1,16 @@
 {
-  "lastRunDate": "2026-04-09",
-  "lastRunTimestamp": "2026-04-09T09:30:00Z",
+  "lastRunDate": "2026-04-10",
+  "articleDate": "2026-04-10",
   "articlesGenerated": ["en", "sv"],
-  "documentsAnalyzed": ["HD03219", "HD03230"],
+  "documentsAnalyzed": ["HD03220", "HD03218", "HD03217"],
+  "documentCount": 3,
   "qualityScore": 100,
-  "leadStory": "Prop. 2025/26:230 - Species protection compensation after Tjäderspelet ruling",
-  "prBranch": "news/content/2026-04-09/propositions"
+  "wordCounts": {"en": 2333, "sv": 1980},
+  "aiMarkersRemaining": 0,
+  "bannedPatterns": 0,
+  "htmlhintErrors": 0,
+  "significanceScores": {"HD03220": 7, "HD03218": 8, "HD03217": 7},
+  "branchName": "news/content/2026-04-10/propositions",
+  "riksmote": "2025/26",
+  "status": "pr-created"
 }
