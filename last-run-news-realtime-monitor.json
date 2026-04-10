@@ -1,23 +1,20 @@
 {
-  "workflow": "news-realtime-monitor",
-  "run_id": "realtime-1026",
   "date": "2026-04-10",
-  "timestamp": "2026-04-10T10:44:00.000Z",
-  "documents_analyzed": 6,
-  "document_types": [
-    "written-questions"
-  ],
-  "dok_ids": [
-    "HD11696",
-    "HD11697",
-    "HD11698",
-    "HD11699",
-    "HD11700",
-    "HD11701"
-  ],
-  "significance_max": 3,
-  "article_generated": false,
+  "runId": "realtime-1424",
+  "hhmm": "1424",
+  "workflowRunId": "24247623775",
   "decision": "ANALYSIS-ONLY",
-  "pr_branch": "news/analysis/2026-04-10/realtime-1026",
-  "analysis_dir": "analysis/daily/2026-04-10/realtime-1026"
+  "maxSignificance": 6,
+  "significanceLevel": "MEDIUM",
+  "documentsAnalyzed": 11,
+  "newDocuments": 5,
+  "previouslyCovered": 6,
+  "keyFindings": [
+    "Migration enforcement cluster: SfU31 (detention), SfU32 (deportation), SfU36 (character requirements)",
+    "S motion HD024075 opposing alcohol deregulation",
+    "MP/C climate questions (HD11702/HD11699) on delayed Styrmedelsutredningen"
+  ],
+  "branch": "news/analysis/2026-04-10/realtime-1424",
+  "filesCommitted": 31,
+  "qualityGatesPassed": true
 }
