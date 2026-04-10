@@ -1,19 +1,21 @@
 {
-  "date": "2026-04-09",
+  "date": "2026-04-10",
   "article_type": "evening-analysis",
   "status": "completed",
-  "timestamp": "2026-04-09T18:35:13.614782Z",
-  "documents_analyzed": 12,
+  "timestamp": "2026-04-10T18:29:22.132337Z",
+  "documents_analyzed": 48,
   "articles_generated": [
     "en",
     "sv"
   ],
   "top_stories": [
-    "NATO forward presence in Finland (Prop. 2025/26:220)",
-    "Doubled criminal penalties (Prop. 2025/26:218)",
-    "Civil servant accountability (Prop. 2025/26:217)"
+    "Deportation reform Prop. 2025/26:235 (Tid\u00f6 flagship)",
+    "SfU migration triple lock (SfU31/32/36)",
+    "Cybersecurity centre (Prop. 2025/26:214)",
+    "Arms trade modernisation (Prop. 2025/26:228)",
+    "MP leads opposition with 7/19 motions"
   ],
-  "analysis_artifacts": 33,
+  "analysis_artifacts": 8,
   "html_validation": "passed",
-  "quality_score": 76
+  "quality_score": 78
 }

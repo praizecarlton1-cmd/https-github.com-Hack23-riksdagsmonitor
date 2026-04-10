@@ -1,13 +1,24 @@
 {
-  "pendingTranslation": [
-    {
-      "articleDate": "2026-04-10",
-      "articleType": "government-propositions",
-      "sourceLanguages": ["en", "sv"],
-      "targetLanguages": ["da", "nb", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
-      "addedAt": "2026-04-10T05:30:00Z",
-      "branchName": "news/content/2026-04-10/propositions"
-    }
+  "date": "2026-04-10",
+  "article_type": "evening-analysis",
+  "source_languages": [
+    "en",
+    "sv"
   ],
-  "lastUpdated": "2026-04-10T05:30:00Z"
+  "pending_translations": [
+    "da",
+    "no",
+    "fi",
+    "de",
+    "fr",
+    "es",
+    "nl",
+    "ar",
+    "he",
+    "ja",
+    "ko",
+    "zh"
+  ],
+  "completed_translations": [],
+  "last_updated": "2026-04-10T18:29:22.000Z"
 }
