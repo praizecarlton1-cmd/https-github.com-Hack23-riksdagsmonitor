@@ -1,12 +1,31 @@
 {
-  "lastRun": "2026-04-09T12:00:00Z",
-  "articleDate": "2026-04-09",
-  "articlesGenerated": ["en", "sv"],
-  "documentsAnalyzed": 20,
-  "keyDocuments": ["HD01NU18", "HD01FöU12", "HD01UU6", "HD01AU11", "HD01MJU30", "HD01SoU16", "HD01SoU17", "HD01SfU18", "HD01MJU18", "HD01FöU11", "HD01JuU15", "HD01JuU16", "HD01KU31", "HD01KU38", "HD01KrU10", "HD01CU18", "HD01CU17", "HD01NU17", "HD01AU12", "HD01SoU37"],
+  "lastRun": "2026-04-10T04:48:44Z",
+  "articleDate": "2026-04-10",
+  "articlesGenerated": [
+    "en",
+    "sv"
+  ],
+  "documentsAnalyzed": 10,
+  "keyDocuments": [
+    "HD01UU6",
+    "HD01SfU16",
+    "HD01FoU8",
+    "HD01FoU12",
+    "HD01FoU11",
+    "HD01TU15",
+    "HD01CU23",
+    "HD01UbU31",
+    "HD01NU18",
+    "HD01JuU15"
+  ],
   "qualityScore": 95,
   "riksmote": "2025/26",
-  "dataFreshness": "2026-04-08",
-  "topFindings": ["FöU12 shelter law (Prop 2025/26:142)", "NU18 energy permits (Prop 2025/26:118)", "UU6 security policy 13 reservations"],
+  "dataFreshness": "2026-04-09",
+  "topFindings": [
+    "UU6 security policy NATO integration",
+    "SfU16 migration Tido Agreement",
+    "FoU8 defence personnel bottleneck",
+    "NU18 renewable energy permits"
+  ],
   "translationPending": true
 }

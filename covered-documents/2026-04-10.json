@@ -1,0 +1,31 @@
+{
+  "date": "2026-04-10",
+  "coveredDocuments": {
+    "committee-reports": [
+      "HD01UU6",
+      "HD01SfU16",
+      "HD01FoU8",
+      "HD01FoU12",
+      "HD01FoU11",
+      "HD01TU15",
+      "HD01CU23",
+      "HD01UbU31",
+      "HD01NU18",
+      "HD01JuU15"
+    ]
+  },
+  "lastUpdated": "2026-04-10T04:48:44Z",
+  "covered_dok_ids": {
+    "HD01UU6": "committee-reports",
+    "HD01SfU16": "committee-reports",
+    "HD01FoU8": "committee-reports",
+    "HD01FoU12": "committee-reports",
+    "HD01FoU11": "committee-reports",
+    "HD01TU15": "committee-reports",
+    "HD01CU23": "committee-reports",
+    "HD01UbU31": "committee-reports",
+    "HD01NU18": "committee-reports",
+    "HD01JuU15": "committee-reports"
+  },
+  "last_updated": "2026-04-10T04:48:44Z"
+}
