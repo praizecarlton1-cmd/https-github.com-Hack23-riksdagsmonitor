@@ -1,24 +1,15 @@
 {
-  "date": "2026-04-10",
-  "article_type": "evening-analysis",
-  "source_languages": [
-    "en",
-    "sv"
-  ],
-  "pending_translations": [
-    "da",
-    "no",
-    "fi",
-    "de",
-    "fr",
-    "es",
-    "nl",
-    "ar",
-    "he",
-    "ja",
-    "ko",
-    "zh"
-  ],
-  "completed_translations": [],
-  "last_updated": "2026-04-10T18:29:22.000Z"
+  "pending_translations": {
+    "2026-04-10": {
+      "committee-reports": {
+        "status": "partial",
+        "translated_languages": ["da","no","fi","de","fr","es","nl","ar","he","ja","ko","zh"],
+        "remaining_sections": ["actions-consequences","critical-assessment","key-takeaway-bullets","what-this-means-per-report"]
+      },
+      "evening-analysis": {"status": "pending","translated_languages": []},
+      "opposition-motions": {"status": "pending","translated_languages": []},
+      "week-ahead": {"status": "pending","translated_languages": []}
+    }
+  },
+  "last_updated": "2026-04-10T00:00:00Z"
 }
