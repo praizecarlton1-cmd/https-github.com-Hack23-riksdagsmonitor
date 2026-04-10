@@ -1,13 +1,48 @@
 {
-  "lastRun": "2026-04-09T12:00:00Z",
-  "articleDate": "2026-04-09",
+  "lastRun": "2026-04-10T07:15:00Z",
+  "articleDate": "2026-04-10",
   "riksmote": "2025/26",
-  "documentsAnalyzed": 3,
-  "documentsDeep": ["HD024070", "HD024071", "HD024072"],
+  "documentsAnalyzed": 19,
+  "documentsDeep": [
+    "HD024074",
+    "HD024073",
+    "HD024072",
+    "HD024071",
+    "HD024070",
+    "HD024069",
+    "HD024068",
+    "HD024067",
+    "HD024063",
+    "HD024039",
+    "HD024037",
+    "HD024045",
+    "HD024014",
+    "HD024007",
+    "HD024023",
+    "HD024012",
+    "HD024064",
+    "HD024016",
+    "HD024032"
+  ],
   "articlesGenerated": 2,
-  "languages": ["en", "sv"],
-  "qualityScores": {"en": 100, "sv": 95},
-  "keyFindings": "Three parties (C,V,MP) challenge government on Sida audit response (skr. 2025/26:226). 4.7B SEK accountability gap. S notably absent.",
-  "aiEnhancements": ["titles", "meta", "why-it-matters", "winners-losers", "critical-assessment", "domain-classification"],
+  "languages": [
+    "en",
+    "sv"
+  ],
+  "qualityScores": {
+    "en": 99,
+    "sv": 95
+  },
+  "keyFindings": "MP leads with 7/19 motions. Cross-party Sida audit challenge (C+V+MP). V+MP oppose youth crime reform (prop 227). S-C converge on welfare (prop 207). SD copyright independence (mot 4007).",
+  "aiEnhancements": [
+    "titles",
+    "meta",
+    "why-it-matters",
+    "winners-losers",
+    "critical-assessment",
+    "timeline-context",
+    "political-impact",
+    "consequences"
+  ],
   "translationDispatched": true
 }

@@ -1,41 +1,76 @@
 {
   "date": "2026-04-10",
-  "interpellations": {
-    "dok_ids": [
-      "HD10429",
-      "HD10430",
-      "HD10428",
-      "HD10427",
-      "HD10426",
-      "HD10425",
-      "HD10424",
-      "HD10423",
-      "HD10422",
-      "HD10421",
-      "HD10420",
-      "HD10419",
-      "HD10418",
-      "HD10417",
-      "HD10415"
+  "coveredDocuments": {
+    "committee-reports": [
+      "HD01UU6",
+      "HD01SfU16",
+      "HD01FoU8",
+      "HD01FoU12",
+      "HD01FoU11",
+      "HD01TU15",
+      "HD01CU23",
+      "HD01UbU31",
+      "HD01NU18",
+      "HD01JuU15"
     ],
-    "generated_at": "2026-04-10T07:20:00Z",
-    "articles": [
-      "2026-04-10-interpellation-debates-en.html",
-      "2026-04-10-interpellation-debates-sv.html"
+    "motions": [
+      "HD024074",
+      "HD024073",
+      "HD024072",
+      "HD024071",
+      "HD024070",
+      "HD024069",
+      "HD024068",
+      "HD024067",
+      "HD024063",
+      "HD024039",
+      "HD024037",
+      "HD024045",
+      "HD024014",
+      "HD024007",
+      "HD024023",
+      "HD024012",
+      "HD024064",
+      "HD024016",
+      "HD024032"
     ]
   },
-  "committee-reports": {
-    "dok_ids": [
-      "HDA125"
-    ],
-    "generated_at": "2026-04-10T06:00:00Z"
+  "lastUpdated": "2026-04-10T07:26:42.994Z",
+  "covered_dok_ids": {
+    "HD01UU6": "committee-reports",
+    "HD01SfU16": "committee-reports",
+    "HD01FoU8": "committee-reports",
+    "HD01FoU12": "committee-reports",
+    "HD01FoU11": "committee-reports",
+    "HD01TU15": "committee-reports",
+    "HD01CU23": "committee-reports",
+    "HD01UbU31": "committee-reports",
+    "HD01NU18": "committee-reports",
+    "HD01JuU15": "committee-reports",
+    "HD024074": "motions",
+    "HD024073": "motions",
+    "HD024072": "motions",
+    "HD024071": "motions",
+    "HD024070": "motions",
+    "HD024069": "motions",
+    "HD024068": "motions",
+    "HD024067": "motions",
+    "HD024063": "motions",
+    "HD024039": "motions",
+    "HD024037": "motions",
+    "HD024045": "motions",
+    "HD024014": "motions",
+    "HD024007": "motions",
+    "HD024023": "motions",
+    "HD024012": "motions",
+    "HD024064": "motions",
+    "HD024016": "motions",
+    "HD024032": "motions"
   },
-  "propositions": {
-    "dok_ids": [
-      "HD01148",
-      "HD01147",
-      "HD01146"
-    ],
-    "generated_at": "2026-04-10T06:30:00Z"
-  }
+  "last_updated": "2026-04-10T07:26:43.005Z",
+  "propositions": [
+    "HD03217",
+    "HD03218",
+    "HD03220"
+  ]
 }
