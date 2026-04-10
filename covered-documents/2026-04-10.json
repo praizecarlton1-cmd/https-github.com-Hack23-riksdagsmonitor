@@ -33,9 +33,17 @@
       "HD024064",
       "HD024016",
       "HD024032"
+    ],
+    "written-questions": [
+      "HD11696",
+      "HD11697",
+      "HD11698",
+      "HD11699",
+      "HD11700",
+      "HD11701"
     ]
   },
-  "lastUpdated": "2026-04-10T07:26:42.994Z",
+  "lastUpdated": "2026-04-10T10:44:00.000Z",
   "covered_dok_ids": {
     "HD01UU6": "committee-reports",
     "HD01SfU16": "committee-reports",
@@ -65,9 +73,15 @@
     "HD024012": "motions",
     "HD024064": "motions",
     "HD024016": "motions",
-    "HD024032": "motions"
+    "HD024032": "motions",
+    "HD11696": "written-questions",
+    "HD11697": "written-questions",
+    "HD11698": "written-questions",
+    "HD11699": "written-questions",
+    "HD11700": "written-questions",
+    "HD11701": "written-questions"
   },
-  "last_updated": "2026-04-10T07:26:43.005Z",
+  "last_updated": "2026-04-10T10:44:00.000Z",
   "propositions": [
     "HD03217",
     "HD03218",
