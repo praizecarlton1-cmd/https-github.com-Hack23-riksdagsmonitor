@@ -3,11 +3,39 @@
     {
       "articleDate": "2026-04-10",
       "articleType": "government-propositions",
-      "sourceLanguages": ["en", "sv"],
-      "targetLanguages": ["da", "nb", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
+      "sourceLanguages": [
+        "en",
+        "sv"
+      ],
+      "targetLanguages": [
+        "da",
+        "nb",
+        "fi",
+        "de",
+        "fr",
+        "es",
+        "nl",
+        "ar",
+        "he",
+        "ja",
+        "ko",
+        "zh"
+      ],
       "addedAt": "2026-04-10T05:30:00Z",
       "branchName": "news/content/2026-04-10/propositions"
     }
   ],
-  "lastUpdated": "2026-04-10T05:30:00Z"
+  "lastUpdated": "2026-04-10T05:30:00Z",
+  "pending": [
+    {
+      "date": "2026-04-10",
+      "type": "interpellation-debates",
+      "source_languages": [
+        "en",
+        "sv"
+      ],
+      "target_languages": "all-extra",
+      "requested_at": "2026-04-10T07:20:00Z"
+    }
+  ]
 }

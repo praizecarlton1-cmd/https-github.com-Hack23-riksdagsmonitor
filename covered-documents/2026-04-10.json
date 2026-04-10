@@ -1,36 +1,41 @@
 {
   "date": "2026-04-10",
-  "coveredDocuments": {
-    "committee-reports": [
-      "HD01UU6",
-      "HD01SfU16",
-      "HD01FoU8",
-      "HD01FoU12",
-      "HD01FoU11",
-      "HD01TU15",
-      "HD01CU23",
-      "HD01UbU31",
-      "HD01NU18",
-      "HD01JuU15"
+  "interpellations": {
+    "dok_ids": [
+      "HD10429",
+      "HD10430",
+      "HD10428",
+      "HD10427",
+      "HD10426",
+      "HD10425",
+      "HD10424",
+      "HD10423",
+      "HD10422",
+      "HD10421",
+      "HD10420",
+      "HD10419",
+      "HD10418",
+      "HD10417",
+      "HD10415"
+    ],
+    "generated_at": "2026-04-10T07:20:00Z",
+    "articles": [
+      "2026-04-10-interpellation-debates-en.html",
+      "2026-04-10-interpellation-debates-sv.html"
     ]
   },
-  "lastUpdated": "2026-04-10T04:48:44Z",
-  "covered_dok_ids": {
-    "HD01UU6": "committee-reports",
-    "HD01SfU16": "committee-reports",
-    "HD01FoU8": "committee-reports",
-    "HD01FoU12": "committee-reports",
-    "HD01FoU11": "committee-reports",
-    "HD01TU15": "committee-reports",
-    "HD01CU23": "committee-reports",
-    "HD01UbU31": "committee-reports",
-    "HD01NU18": "committee-reports",
-    "HD01JuU15": "committee-reports"
+  "committee-reports": {
+    "dok_ids": [
+      "HDA125"
+    ],
+    "generated_at": "2026-04-10T06:00:00Z"
   },
-  "last_updated": "2026-04-10T04:48:44Z",
-  "propositions": [
-    "HD03217",
-    "HD03218",
-    "HD03220"
-  ]
+  "propositions": {
+    "dok_ids": [
+      "HD01148",
+      "HD01147",
+      "HD01146"
+    ],
+    "generated_at": "2026-04-10T06:30:00Z"
+  }
 }

@@ -1,12 +1,26 @@
 {
-  "lastRun": "2026-04-08T12:00:00Z",
-  "date": "2026-04-08",
-  "articlesGenerated": 2,
-  "languages": ["en", "sv"],
-  "translationDispatched": true,
-  "dokIds": ["HD10411","HD10412","HD10413","HD10414","HD10415","HD10416","HD10417","HD10418","HD10419","HD10420","HD10421","HD10422","HD10423","HD10424","HD10425","HD10426","HD10427","HD10428","HD10429","HD10430"],
-  "newDokIds": ["HD10429", "HD10430"],
-  "qualityScore": 79,
-  "analysisDepth": "deep",
-  "keyFindings": "SD challenges coalition partners Forssmed (KD) and Strömmer (M) on mosque extremism and assembly rights"
+  "last_run": "2026-04-10T07:20:00Z",
+  "date": "2026-04-10",
+  "riksmote": "2025/26",
+  "articles_generated": [
+    "en",
+    "sv"
+  ],
+  "documents_analyzed": [
+    "HD10429",
+    "HD10430"
+  ],
+  "total_interpellations": 15,
+  "parties": {
+    "S": 12,
+    "SD": 2,
+    "V": 1
+  },
+  "quality_score": 100,
+  "key_findings": [
+    "SD challenges own coalition partners",
+    "HD10429: Farivar vs Strommer on proposition 133",
+    "HD10430: Jomshof vs Forssmed on mosque extremism"
+  ],
+  "pr_branch": "news/content/2026-04-10/interpellations"
 }
