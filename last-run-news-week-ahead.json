@@ -1,0 +1,32 @@
+{
+  "workflow": "news-week-ahead",
+  "last_run": "2026-04-10T16:48:00.000Z",
+  "article_date": "2026-04-10",
+  "article_type": "week-ahead",
+  "languages_generated": ["en", "sv"],
+  "articles_created": [
+    "news/2026-04-10-week-ahead-en.html",
+    "news/2026-04-10-week-ahead-sv.html"
+  ],
+  "analysis_subfolder": "week-ahead",
+  "analysis_files": 9,
+  "data_source": "riksdag-open-data-api",
+  "mcp_status": "tools_unavailable_used_direct_api",
+  "key_events": [
+    "Vårpropositionen debate (Mon Apr 13)",
+    "KU constitutional hearings x5 (Tue+Thu Apr 14+16)",
+    "JO election (Wed Apr 15)",
+    "PM Question Time (Thu Apr 16)",
+    "Plenary voting x2 (Wed+Thu)"
+  ],
+  "covered_dok_ids": {
+    "HD01SfU31": "committee-reports",
+    "HD01SfU32": "committee-reports",
+    "HD01SfU36": "committee-reports",
+    "HD03220": "propositions",
+    "HD03218": "propositions",
+    "HD03217": "propositions"
+  },
+  "status": "completed",
+  "pr_branch": "news/content/2026-04-10/week-ahead"
+}
