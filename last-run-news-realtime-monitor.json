@@ -1,20 +1,16 @@
 {
-  "date": "2026-04-10",
-  "runId": "realtime-1424",
-  "hhmm": "1424",
-  "workflowRunId": "24247623775",
-  "decision": "ANALYSIS-ONLY",
-  "maxSignificance": 6,
-  "significanceLevel": "MEDIUM",
-  "documentsAnalyzed": 11,
-  "newDocuments": 5,
-  "previouslyCovered": 6,
-  "keyFindings": [
-    "Migration enforcement cluster: SfU31 (detention), SfU32 (deportation), SfU36 (character requirements)",
-    "S motion HD024075 opposing alcohol deregulation",
-    "MP/C climate questions (HD11702/HD11699) on delayed Styrmedelsutredningen"
-  ],
-  "branch": "news/analysis/2026-04-10/realtime-1424",
-  "filesCommitted": 31,
-  "qualityGatesPassed": true
+  "date": "2026-04-11",
+  "runId": "realtime-1212",
+  "hhmm": "1212",
+  "workflowRunId": "24282187447",
+  "decision": "NOOP",
+  "reason": "MCP server unavailable (gateway alive, 0 tools exposed after 3 retries). Saturday - parliament not in session.",
+  "maxSignificance": 0,
+  "significanceLevel": "NONE",
+  "documentsAnalyzed": 0,
+  "newDocuments": 0,
+  "previouslyCovered": 0,
+  "keyFindings": [],
+  "mcpStatus": "FAILED - gateway awmg-riksdag-regering v0.2.17 alive, 0 tools available",
+  "qualityGatesPassed": false
 }
