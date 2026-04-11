@@ -1,15 +1,12 @@
 {
-  "pending_translations": {
-    "2026-04-10": {
-      "committee-reports": {
-        "status": "partial",
-        "translated_languages": ["da","no","fi","de","fr","es","nl","ar","he","ja","ko","zh"],
-        "remaining_sections": ["actions-consequences","critical-assessment","key-takeaway-bullets","what-this-means-per-report"]
-      },
-      "evening-analysis": {"status": "pending","translated_languages": []},
-      "opposition-motions": {"status": "pending","translated_languages": []},
-      "week-ahead": {"status": "pending","translated_languages": []}
+  "lastUpdated": "2026-04-11T09:15:00Z",
+  "pendingTranslations": [
+    {
+      "articleDate": "2026-04-11",
+      "articleType": "weekly-review",
+      "sourceLanguages": ["en", "sv"],
+      "targetLanguages": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
+      "status": "pending"
     }
-  },
-  "last_updated": "2026-04-10T00:00:00Z"
+  ]
 }

@@ -1,0 +1,21 @@
+{
+  "lastRun": "2026-04-11T09:15:00Z",
+  "articleDate": "2026-04-11",
+  "articleType": "weekly-review",
+  "languagesGenerated": ["en", "sv"],
+  "analysisSubfolder": "weekly-review",
+  "documentsAnalyzed": 150,
+  "weekPeriod": "2026-04-04 to 2026-04-10",
+  "riksmote": "2025/26",
+  "weekLabel": "2026-W15",
+  "mcpStatus": "unavailable",
+  "analysisSource": "cross-referenced from daily analyses",
+  "topDocuments": [
+    {"dok_id": "HD03235", "score": 9, "title": "Deportation rules"},
+    {"dok_id": "HD01FöU12", "score": 9, "title": "Shelter law"},
+    {"dok_id": "HD03214", "score": 8, "title": "Cybersecurity center"},
+    {"dok_id": "HD03228", "score": 8, "title": "Arms exports"},
+    {"dok_id": "HD01UU6", "score": 8, "title": "Security policy"}
+  ],
+  "prBranch": "news/content/2026-04-11/weekly-review"
+}
