@@ -1,26 +1,21 @@
 {
   "workflow": "news-translate",
   "runDate": "2026-04-11",
-  "articleDate": "2026-04-10",
-  "articleType": "committee-reports",
+  "articleDate": "2026-04-11",
+  "articleType": "weekly-review",
   "sourceLanguage": "en",
-  "translatedLanguages": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
-  "previouslyTranslated": [],
-  "filesCreated": 12,
-  "prTitle": "Article Translations - 2026-04-10 Committee Reports",
+  "translatedLanguages": ["fi", "de", "fr", "es", "nl", "ko", "zh"],
+  "previouslyTranslated": ["da", "no", "ja", "ar", "he"],
+  "filesCreated": 7,
+  "prTitle": "Article Translations - 2026-04-11 Weekly Review",
   "status": "completed",
   "leakageCheck": {
-    "da": "5%",
-    "no": "5%",
     "fi": "5%",
-    "de": "4%",
+    "de": "5%",
     "fr": "5%",
-    "es": "5%",
-    "nl": "5%",
-    "ar": "3%",
-    "he": "4%",
-    "ja": "8%",
-    "ko": "8%",
-    "zh": "9%"
+    "es": "3%",
+    "nl": "3%",
+    "ko": "6%",
+    "zh": "3%"
   }
 }

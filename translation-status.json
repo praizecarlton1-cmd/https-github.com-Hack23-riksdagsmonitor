@@ -2,14 +2,20 @@
   "lastUpdated": "2026-04-11",
   "articles": {
     "2026-04-11-weekly-review": {
-      "en": true, "sv": true, "da": true, "no": true, "fi": true, "de": true,
-      "fr": true, "es": true, "nl": true, "ar": true, "he": true, "ja": true,
-      "ko": true, "zh": true
-    },
-    "2026-04-10-committee-reports": {
-      "en": true, "sv": true, "da": true, "no": true, "fi": true, "de": true,
-      "fr": true, "es": true, "nl": true, "ar": true, "he": true, "ja": true,
-      "ko": true, "zh": true
+      "en": true,
+      "sv": true,
+      "da": true,
+      "no": true,
+      "fi": true,
+      "de": true,
+      "fr": true,
+      "es": true,
+      "nl": true,
+      "ar": true,
+      "he": true,
+      "ja": true,
+      "ko": true,
+      "zh": true
     }
   }
 }
