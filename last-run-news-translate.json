@@ -1,17 +1,11 @@
 {
   "workflow": "news-translate",
-  "last_run": "2026-04-10T00:00:00Z",
-  "status": "success",
-  "articles_translated": [
-    {
-      "date": "2026-04-10",
-      "type": "committee-reports",
-      "languages": ["da","no","fi","de","fr","es","nl","ar","he","ja","ko","zh"],
-      "source": "en",
-      "sections_translated": ["meta","headings","lede","deep-analysis-partial","labels","footer"],
-      "sections_remaining": ["actions-consequences","critical-assessment","what-this-means-details","key-takeaway-bullets"]
-    }
-  ],
-  "deferred": ["evening-analysis","opposition-motions","week-ahead"],
-  "notes": "Partial deep analysis translation due to time constraints. Actions & Consequences and Critical Assessment paragraphs remain in EN."
+  "runDate": "2026-04-11T10:30:00Z",
+  "articleDate": "2026-04-11",
+  "articleType": "weekly-review",
+  "languagesTranslated": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
+  "filesCreated": 12,
+  "prCreated": true,
+  "validationPassed": true,
+  "notes": "All 12 languages translated using parallel AI agents. RTL verified for ar/he. BCP-47 nb for Norwegian."
 }

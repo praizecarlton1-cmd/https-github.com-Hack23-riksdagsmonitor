@@ -1,10 +1,25 @@
 {
-  "lastUpdated": "2026-04-11T09:15:00Z",
-  "pendingTranslations": [
+  "lastUpdated": "2026-04-11T10:30:00Z",
+  "completedTranslations": [
     {
       "articleDate": "2026-04-11",
       "articleType": "weekly-review",
-      "sourceLanguages": ["en", "sv"],
+      "sourceLanguage": "en",
+      "targetLanguages": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
+      "status": "completed",
+      "prCreated": true
+    }
+  ],
+  "pendingTranslations": [
+    {
+      "articleDate": "2026-04-10",
+      "articleTypes": ["committee-reports", "evening-analysis", "opposition-motions", "week-ahead"],
+      "targetLanguages": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
+      "status": "pending"
+    },
+    {
+      "articleDate": "2026-04-09",
+      "articleTypes": ["evening-analysis"],
       "targetLanguages": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
       "status": "pending"
     }
