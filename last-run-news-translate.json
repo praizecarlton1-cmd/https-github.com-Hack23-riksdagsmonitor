@@ -1,11 +1,23 @@
 {
   "workflow": "news-translate",
-  "runDate": "2026-04-11T10:30:00Z",
+  "runDate": "2026-04-11",
   "articleDate": "2026-04-11",
   "articleType": "weekly-review",
-  "languagesTranslated": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
-  "filesCreated": 12,
-  "prCreated": true,
-  "validationPassed": true,
-  "notes": "All 12 languages translated using parallel AI agents. RTL verified for ar/he. BCP-47 nb for Norwegian."
+  "sourceLanguage": "en",
+  "translatedLanguages": ["fi", "de", "fr", "es", "nl", "ar", "he", "ko", "zh"],
+  "previouslyTranslated": ["da", "no", "ja"],
+  "filesCreated": 9,
+  "prTitle": "Article Translations - 2026-04-11 Weekly Review",
+  "status": "completed",
+  "leakageCheck": {
+    "de": "3%",
+    "fr": "3%",
+    "fi": "3%",
+    "es": "3%",
+    "nl": "3%",
+    "ar": "3%",
+    "he": "3%",
+    "ko": "3%",
+    "zh": "3%"
+  }
 }
