@@ -1,21 +1,33 @@
 {
-  "date": "2026-04-10",
-  "article_type": "evening-analysis",
-  "status": "completed",
-  "timestamp": "2026-04-10T18:29:22.132337Z",
-  "documents_analyzed": 48,
-  "articles_generated": [
-    "en",
-    "sv"
+  "workflow": "news-evening-analysis",
+  "date": "2026-04-11",
+  "timestamp": "2026-04-11T16:32:19.522870Z",
+  "riksmote": "2025/26",
+  "mode": "weekly-wrap-up",
+  "coverage_depth": "comprehensive",
+  "analysis_depth": "deep",
+  "documents_analyzed": 27,
+  "articles_generated": 0,
+  "analysis_files_generated": 9,
+  "skip_article_generation": true,
+  "reason": "Saturday weekly wrap-up - cross-referenced from weekly-review sibling",
+  "key_dok_ids": [
+    "HD03235",
+    "HD03220",
+    "HD03218",
+    "HD03217",
+    "HD01FoU12",
+    "HD01UU6",
+    "HD01SfU31",
+    "HD01SfU32",
+    "HD01SfU36",
+    "HD10430",
+    "HD10429"
   ],
-  "top_stories": [
-    "Deportation reform Prop. 2025/26:235 (Tid\u00f6 flagship)",
-    "SfU migration triple lock (SfU31/32/36)",
-    "Cybersecurity centre (Prop. 2025/26:214)",
-    "Arms trade modernisation (Prop. 2025/26:228)",
-    "MP leads opposition with 7/19 motions"
-  ],
-  "analysis_artifacts": 8,
-  "html_validation": "passed",
-  "quality_score": 78
+  "top_significance": {
+    "dok_id": "HD03235",
+    "score": 9,
+    "topic": "deportation reform"
+  },
+  "pr_branch": "news/content/2026-04-11/evening-analysis"
 }

@@ -17,5 +17,12 @@
       "ko": true,
       "zh": true
     }
+  },
+  "evening-analysis": {
+    "date": "2026-04-11",
+    "status": "analysis-only",
+    "articles_generated": 0,
+    "translation_needed": false,
+    "reason": "Saturday analysis-only run, no articles to translate"
   }
 }
