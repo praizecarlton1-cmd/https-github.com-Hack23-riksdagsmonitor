@@ -1,21 +1,13 @@
 {
   "workflow": "news-translate",
-  "runDate": "2026-04-11",
-  "articleDate": "2026-04-11",
-  "articleType": "weekly-review",
-  "sourceLanguage": "en",
-  "translatedLanguages": ["fi", "de", "fr", "es", "nl", "ko", "zh"],
-  "previouslyTranslated": ["da", "no", "ja", "ar", "he"],
-  "filesCreated": 7,
-  "prTitle": "Article Translations - 2026-04-11 Weekly Review",
+  "last_run": "2026-04-12T19:15:00Z",
+  "article_date": "2026-04-12",
+  "article_type": "monthly-review",
+  "source_language": "en",
+  "translated_languages": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko"],
+  "skipped_languages": ["zh"],
+  "skipped_reason": "zh translation already existed",
   "status": "completed",
-  "leakageCheck": {
-    "fi": "5%",
-    "de": "5%",
-    "fr": "5%",
-    "es": "3%",
-    "nl": "3%",
-    "ko": "6%",
-    "zh": "3%"
-  }
+  "files_created": 11,
+  "validation": "all_passed"
 }
