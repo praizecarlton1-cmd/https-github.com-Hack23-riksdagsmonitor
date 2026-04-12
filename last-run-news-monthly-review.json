@@ -1,0 +1,20 @@
+{
+  "workflow": "news-monthly-review",
+  "last_run": "2026-04-12T12:00:00Z",
+  "article_date": "2026-04-12",
+  "article_type": "monthly-review",
+  "languages_generated": ["en", "sv"],
+  "documents_analyzed": 302,
+  "propositions": 66,
+  "committee_reports": 61,
+  "motions": 130,
+  "interpellations": 44,
+  "written_questions": 105,
+  "analysis_depth": "deep",
+  "riksmote": "2025/26",
+  "period": "2026-03-13 to 2026-04-12",
+  "mcp_status": "unavailable_used_public_api",
+  "pr_created": true,
+  "analysis_artifacts": 9,
+  "key_propositions": ["HD03235", "HD03220", "HD03229", "HD03218", "HD03214", "HD03228", "HD03213", "HD03215", "HD03217"]
+}
