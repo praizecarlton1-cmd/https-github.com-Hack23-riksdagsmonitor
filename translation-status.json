@@ -1,11 +1,1 @@
-{
-  "last_updated": "2026-04-13T00:00:00Z",
-  "articles": {
-    "2026-04-13-interpellation-debates": {
-      "source": "en",
-      "generated": ["en", "sv"],
-      "pending": ["da", "nb", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
-      "date": "2026-04-13"
-    }
-  }
-}
+{"pending_translations":[{"article_date":"2026-04-13","article_type":"month-ahead","source_language":"en","target_languages":["da","no","fi","de","fr","es","nl","ar","he","ja","ko","zh"],"priority":"normal","created_at":"2026-04-13T23:35:00Z"}]}
