@@ -1,6 +1,6 @@
 {
-  "lastRunDate": "2026-04-10",
-  "articleDate": "2026-04-10",
+  "lastRunDate": "2026-04-13",
+  "articleDate": "2026-04-13",
   "articlesGenerated": [],
   "documentsAnalyzed": ["HD03214", "HD03216", "HD03228", "HD03235", "HD03114"],
   "documentCount": 5,
@@ -10,8 +10,10 @@
   "bannedPatterns": 0,
   "htmlhintErrors": 0,
   "significanceScores": {"HD03235": 9, "HD03214": 8, "HD03228": 8, "HD03216": 6, "HD03114": 6},
-  "branchName": "news/content/2026-04-10/propositions-analysis",
+  "branchName": "news/content/2026-04-13/propositions-analysis",
   "riksmote": "2025/26",
   "status": "analysis-only-pr",
-  "note": "MCP gateway returned empty tool lists - analysis only from lookback data"
+  "note": "MCP gateway returned 401 unauthorized - analysis only from lookback data (2026-04-10)",
+  "dataSourceDate": "2026-04-10",
+  "mcpGatewayError": "401 Unauthorized - invalid API key"
 }

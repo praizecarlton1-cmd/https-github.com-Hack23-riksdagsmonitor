@@ -1,16 +1,8 @@
 {
   "date": "2026-04-13",
-  "committeeReports": [
-    "HD01UU6",
-    "HD01SfU16",
-    "HD01FöU8",
-    "HD01TU15",
-    "HD01CU23",
-    "HD01UbU31"
-  ],
+  "propositions": ["HD03214", "HD03216", "HD03228", "HD03235", "HD03114"],
   "analysisOnly": true,
   "mcpUnavailable": true,
-  "dataSourceDate": "2026-04-09",
-  "analysisArtifacts": 21,
-  "perDocAnalysesEnriched": true
+  "dataSourceDate": "2026-04-10",
+  "analysisArtifacts": 19
 }

@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-04-13T06:17:00Z",
+  "lastRun": "2026-04-13T05:40:00Z",
   "articleDate": "2026-04-13",
   "articlesGenerated": [],
   "documentsAnalyzed": 6,
@@ -20,11 +20,9 @@
     "FöU8 defence personnel bottleneck 5/10"
   ],
   "translationPending": false,
-  "mcpStatus": "unavailable - 0 tools registered after retries",
+  "mcpStatus": "unavailable - 0 tools registered after 5 retries",
   "analysisOnly": true,
   "lookbackDate": "2026-04-10",
   "dataSourceDate": "2026-04-09",
-  "analysisArtifacts": 21,
-  "perDocAnalysesEnriched": true,
-  "crossReferenceMapEnriched": true
+  "analysisArtifacts": 21
 }
