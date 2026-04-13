@@ -1,31 +1,27 @@
 {
-  "lastRun": "2026-04-10T04:48:44Z",
-  "articleDate": "2026-04-10",
-  "articlesGenerated": [
-    "en",
-    "sv"
-  ],
-  "documentsAnalyzed": 10,
+  "lastRun": "2026-04-13T04:55:00Z",
+  "articleDate": "2026-04-13",
+  "articlesGenerated": [],
+  "documentsAnalyzed": 6,
   "keyDocuments": [
     "HD01UU6",
     "HD01SfU16",
-    "HD01FoU8",
-    "HD01FoU12",
-    "HD01FoU11",
+    "HD01FöU8",
     "HD01TU15",
     "HD01CU23",
-    "HD01UbU31",
-    "HD01NU18",
-    "HD01JuU15"
+    "HD01UbU31"
   ],
-  "qualityScore": 95,
+  "qualityScore": 0,
   "riksmote": "2025/26",
   "dataFreshness": "2026-04-09",
   "topFindings": [
-    "UU6 security policy NATO integration",
-    "SfU16 migration Tido Agreement",
-    "FoU8 defence personnel bottleneck",
-    "NU18 renewable energy permits"
+    "UU6 security policy NATO integration 7/10",
+    "SfU16 migration Tido Agreement 6/10",
+    "FöU8 defence personnel bottleneck 5/10"
   ],
-  "translationPending": true
+  "translationPending": false,
+  "mcpStatus": "unavailable - 0 tools registered",
+  "analysisOnly": true,
+  "lookbackDate": "2026-04-10",
+  "dataSourceDate": "2026-04-09"
 }
