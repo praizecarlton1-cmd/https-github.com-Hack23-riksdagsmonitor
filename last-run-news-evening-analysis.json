@@ -1,33 +1,25 @@
 {
   "workflow": "news-evening-analysis",
-  "date": "2026-04-11",
-  "timestamp": "2026-04-11T16:32:19.522870Z",
+  "run_date": "2026-04-13",
+  "article_date": "2026-04-13",
   "riksmote": "2025/26",
-  "mode": "weekly-wrap-up",
-  "coverage_depth": "comprehensive",
-  "analysis_depth": "deep",
-  "documents_analyzed": 27,
-  "articles_generated": 0,
-  "analysis_files_generated": 9,
-  "skip_article_generation": true,
-  "reason": "Saturday weekly wrap-up - cross-referenced from weekly-review sibling",
-  "key_dok_ids": [
-    "HD03235",
-    "HD03220",
-    "HD03218",
-    "HD03217",
-    "HD01FoU12",
-    "HD01UU6",
-    "HD01SfU31",
-    "HD01SfU32",
-    "HD01SfU36",
-    "HD10430",
-    "HD10429"
+  "day_type": "weekday",
+  "articles_generated": ["en", "sv"],
+  "analysis_files": 8,
+  "documents_analyzed": 61,
+  "cross_referenced_types": ["propositions", "committeeReports", "motions", "interpellations", "realtime-1433"],
+  "key_topics": [
+    "Spring Budget Offensive (Prop. 100, 99, 236)",
+    "20 committee reports rejecting 404+ motions",
+    "Security-migration cluster",
+    "Climate-fiscal contradiction (MJU30 vs Prop. 236)",
+    "Gang crime penalties (Prop. 218)",
+    "NATO Finland deployment (Prop. 220)",
+    "SD interpellations (HD10429, HD10430)"
   ],
-  "top_significance": {
-    "dok_id": "HD03235",
-    "score": 9,
-    "topic": "deportation reform"
-  },
-  "pr_branch": "news/content/2026-04-11/evening-analysis"
+  "significance_score": 8.5,
+  "branch": "news/content/2026-04-13/evening-analysis",
+  "pr_created": true,
+  "mcp_status": "direct_url_only",
+  "completed_at": "2026-04-13T18:12:00Z"
 }
