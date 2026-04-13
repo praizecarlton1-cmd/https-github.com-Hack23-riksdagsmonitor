@@ -1,12 +1,16 @@
 {
-  "lastRun": "2026-04-08T12:00:00Z",
-  "date": "2026-04-08",
-  "articlesGenerated": 2,
-  "languages": ["en", "sv"],
-  "translationDispatched": true,
-  "dokIds": ["HD10411","HD10412","HD10413","HD10414","HD10415","HD10416","HD10417","HD10418","HD10419","HD10420","HD10421","HD10422","HD10423","HD10424","HD10425","HD10426","HD10427","HD10428","HD10429","HD10430"],
-  "newDokIds": ["HD10429", "HD10430"],
-  "qualityScore": 79,
+  "lastRun": "2026-04-13T07:25:00Z",
+  "date": "2026-04-13",
+  "articlesGenerated": 0,
+  "languages": [],
+  "translationDispatched": false,
+  "dokIds": ["HD10429", "HD10430"],
+  "newDokIds": [],
+  "qualityScore": 0,
   "analysisDepth": "deep",
-  "keyFindings": "SD challenges coalition partners Forssmed (KD) and Strömmer (M) on mosque extremism and assembly rights"
+  "keyFindings": "Analysis-only PR: SD challenges coalition partners Strömmer (M) and Forssmed (KD) on freedom of expression and mosque hate speech. MCP server unavailable (0 tools after 5 retries); data sourced via lookback from 2026-04-08.",
+  "outcome": "analysis-only-pr",
+  "mcpStatus": "unavailable (0 tools registered after 5 connection attempts)",
+  "analysisArtifacts": 13,
+  "lookbackDate": "2026-04-08"
 }
