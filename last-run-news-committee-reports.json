@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-04-13T10:10:00Z",
+  "lastRun": "2026-04-13T14:45:00Z",
   "articleDate": "2026-04-13",
   "articlesGenerated": ["en", "sv"],
   "documentsAnalyzed": 20,
@@ -17,15 +17,16 @@
     "Migration enforcement package SfU16/31/32/36 consolidated",
     "FöU8 defence personnel bottleneck 98 proposals rejected",
     "UU6 security policy 51 motions rejected including DCA debate",
-    "UFöU3 NATO forward presence in Finland decided"
+    "MJU30 climate goals reframed to EU-aligned milestones"
   ],
   "translationPending": true,
-  "mcpStatus": "direct endpoint OK via undici proxy",
+  "mcpStatus": "MCP gateway unavailable for fresh generation — used existing analysis",
   "analysisOnly": false,
   "dataSourceDate": "2026-04-13",
   "analysisArtifacts": 49,
   "perDocAnalyses": 20,
   "batchAnalyses": 9,
   "dataFiles": 20,
-  "prCreated": true
+  "prCreated": true,
+  "enhancement": "SV article enhanced with evidence-based per-entry analysis replacing generic boilerplate"
 }
