@@ -1,21 +1,22 @@
 {
-  "lastRun": "2026-04-10T17:45:00Z",
-  "articleDate": "2026-04-10",
+  "lastRun": "2026-04-13T07:45:00Z",
+  "articleDate": "2026-04-13",
   "riksmote": "2025/26",
   "documentsAnalyzed": 19,
   "documentsDeep": [
-    "HD024074", "HD024073", "HD024072", "HD024071", "HD024070",
-    "HD024069", "HD024068", "HD024067", "HD024064", "HD024063",
-    "HD024045", "HD024039", "HD024037", "HD024032", "HD024023",
-    "HD024016", "HD024014", "HD024012", "HD024007"
+    "HD024075", "HD024074", "HD024073", "HD024072", "HD024071",
+    "HD024070", "HD024069", "HD024068", "HD024067", "HD024063",
+    "HD024057", "HD024056", "HD024045", "HD024037", "HD024032",
+    "HD024021", "HD024015", "HD024012", "HD024007"
   ],
   "articlesGenerated": 0,
-  "articleSkipped": true,
-  "articleSkipReason": "Articles already exist from earlier run (07:15 UTC)",
-  "languages": ["en", "sv"],
+  "articleSkipped": false,
+  "articleSkipReason": "MCP gateway tool routing unavailable — generate-news-enhanced.ts failed",
+  "languages": [],
   "analysisOnly": true,
-  "perFileAnalysesCompleted": 19,
-  "batchFilesEnriched": ["stakeholder-perspectives", "classification-results", "significance-scoring", "threat-analysis", "cross-reference-map"],
-  "keyFindings": "Completed 19/19 per-file analyses. 5 cross-party clusters: Sida audit (C+V+MP), youth crime (V+MP), welfare (S+C), housing (S+MP), copyright (SD+C). MP leads with 7 motions.",
-  "translationDispatched": false
+  "perFileAnalysesCompleted": 5,
+  "batchFilesEnriched": ["synthesis-summary", "swot-analysis", "risk-assessment", "significance-scoring", "threat-analysis", "stakeholder-perspectives", "classification-results", "cross-reference-map", "data-download-manifest"],
+  "keyFindings": "19 motions analyzed (5 new). MP leads 8/19 (42%). S-MP competition policy bloc (mot.4015+4057 vs prop.203). C-V-MP Sida audit cluster (mot.4070-4072). Education battleground S+MP in UbU. S targets alcohol deregulation wedge.",
+  "translationDispatched": false,
+  "mcpGatewayStatus": "tools_unavailable"
 }
