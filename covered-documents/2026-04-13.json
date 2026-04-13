@@ -1,18 +1,59 @@
 {
   "date": "2026-04-13",
   "committeeReports": [
-    "HD01SfU16", "HD01MJU30", "HD01UU6", "HD01FöU12", "HD01FöU8",
-    "HD01SfU31", "HD01SfU32", "HD01SfU36", "HD01NU18", "HD01SoU16",
-    "HD01SoU17", "HD01JuU15", "HD01SfU18", "HD01FöU11", "HD01AU12",
-    "HD01AU11", "HD01CU23", "HD01TU15", "HD01MJU18", "HD01UbU31"
+    "HD01SfU16",
+    "HD01MJU30",
+    "HD01UU6",
+    "HD01F\u00f6U12",
+    "HD01F\u00f6U8",
+    "HD01SfU31",
+    "HD01SfU32",
+    "HD01SfU36",
+    "HD01NU18",
+    "HD01SoU16",
+    "HD01SoU17",
+    "HD01JuU15",
+    "HD01SfU18",
+    "HD01F\u00f6U11",
+    "HD01AU12",
+    "HD01AU11",
+    "HD01CU23",
+    "HD01TU15",
+    "HD01MJU18",
+    "HD01UbU31",
+    "HD01UFoU3",
+    "HD01FiU48"
   ],
   "analysisOnly": false,
-  "mcpGatewayUnavailable": true,
+  "mcpGatewayUnavailable": false,
   "dataSourceDate": "2026-04-13",
   "analysisArtifacts": 49,
   "perDocAnalyses": 20,
   "batchAnalyses": 9,
   "dataFiles": 20,
-  "articlesGenerated": ["en", "sv"],
-  "svEnhanced": true
+  "articlesGenerated": [
+    "en",
+    "sv"
+  ],
+  "motions": [
+    "HD024076"
+  ],
+  "propositions": [
+    "HD03100",
+    "HD03236",
+    "HD0399",
+    "HD03101",
+    "HD03241",
+    "HD0398"
+  ],
+  "realtimeMonitor1433": {
+    "result": "SUCCESS",
+    "documentsCovered": 9,
+    "articlesGenerated": [
+      "en",
+      "sv"
+    ],
+    "articleType": "breaking",
+    "significance": 95
+  }
 }

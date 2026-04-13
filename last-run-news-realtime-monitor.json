@@ -1,22 +1,15 @@
 {
-  "date": "2026-04-12",
-  "runId": "realtime-1214",
-  "hhmm": "1214",
-  "workflowRunId": "24306474959",
-  "decision": "NOOP",
-  "reason": "Sunday - parliament not in session. MCP gateway alive but 0 tools exposed (same as yesterday). Direct Riksdag API found 3 committee reports from Apr 10 (SfU migration package: SfU36, SfU32, SfU31) all in 'planerat' status. Max severity score: 3 (LOW). No events reached MEDIUM (4+) or HIGH (7+) threshold.",
-  "maxSignificance": 3,
-  "significanceLevel": "LOW",
-  "documentsAnalyzed": 0,
-  "newDocuments": 3,
-  "previouslyCovered": 0,
-  "keyFindings": [
-    "HD01SfU36: Skärpta krav på vandel för uppehållstillstånd (planerat, beslut 2026-06-03)",
-    "HD01SfU32: Stärkt återvändandeverksamhet (planerat, beslut 2026-05-26)",
-    "HD01SfU31: Nytt regelverk för uppsikt och förvar (planerat, beslut 2026-05-26)"
+  "workflow": "news-realtime-monitor",
+  "lastRun": "2026-04-13T14:33:00Z",
+  "result": "SUCCESS",
+  "articlesGenerated": [
+    "en",
+    "sv"
   ],
-  "mcpStatus": "PARTIAL - gateway awmg-riksdag-regering v0.2.17 alive, 0 tools available, direct API fallback used",
-  "qualityGatesPassed": true,
-  "directApiUsed": true,
-  "calendarStatus": "API returned HTML instead of JSON (known issue)"
+  "articleType": "breaking",
+  "documentsCovered": 9,
+  "significanceScore": 95,
+  "topEvent": "Spring Budget Package \u2014 6 Finansdepartementet propositions + NATO + V migration motion",
+  "analysisArtifacts": 20,
+  "runId": "1433"
 }
