@@ -1,13 +1,13 @@
 {
   "workflow": "news-translate",
-  "last_run": "2026-04-12T19:15:00Z",
-  "article_date": "2026-04-12",
-  "article_type": "monthly-review",
+  "last_run": "2026-04-13T10:17:00Z",
+  "article_date": "2026-04-10",
+  "article_type": "committee-reports",
   "source_language": "en",
-  "translated_languages": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko"],
-  "skipped_languages": ["zh"],
-  "skipped_reason": "zh translation already existed",
+  "translated_languages": ["no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
+  "skipped_languages": [],
   "status": "completed",
   "files_created": 11,
-  "validation": "all_passed"
+  "validation": "all_passed",
+  "note": "Today (2026-04-13) had no EN sources and was deferred. Translated most recent committee-reports from 2026-04-10."
 }
