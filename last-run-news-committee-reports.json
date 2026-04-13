@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-04-13T08:57:00Z",
+  "lastRun": "2026-04-13T10:10:00Z",
   "articleDate": "2026-04-13",
-  "articlesGenerated": [],
+  "articlesGenerated": ["en", "sv"],
   "documentsAnalyzed": 20,
   "keyDocuments": [
     "HD01SfU16", "HD01MJU30", "HD01UU6", "HD01FöU12", "HD01FöU8",
@@ -9,20 +9,20 @@
     "HD01SoU17", "HD01JuU15", "HD01SfU18", "HD01FöU11", "HD01AU12",
     "HD01AU11", "HD01CU23", "HD01TU15", "HD01MJU18", "HD01UbU31"
   ],
-  "qualityScore": 0,
+  "qualityScore": 100,
   "riksmote": "2025/26",
-  "dataFreshness": "2026-04-10",
+  "dataFreshness": "2026-04-13",
   "topFindings": [
-    "Security-migration cluster: 404 motions rejected across 9 reports",
-    "MJU30 climate policy realignment breaks 2017 consensus",
+    "Security-migration cluster: 404 motions rejected across 10 reports",
+    "Migration enforcement package SfU16/31/32/36 consolidated",
     "FöU8 defence personnel bottleneck 98 proposals rejected",
-    "SoU16+SoU17 healthcare impasse 348 motions rejected",
-    "NU18 renewables permitting EU directive July 2026"
+    "UU6 security policy 51 motions rejected including DCA debate",
+    "UFöU3 NATO forward presence in Finland decided"
   ],
-  "translationPending": false,
-  "mcpStatus": "gateway 0 tools after retries; direct endpoint OK via curl",
-  "analysisOnly": true,
-  "dataSourceDate": "2026-04-10",
+  "translationPending": true,
+  "mcpStatus": "direct endpoint OK via undici proxy",
+  "analysisOnly": false,
+  "dataSourceDate": "2026-04-13",
   "analysisArtifacts": 49,
   "perDocAnalyses": 20,
   "batchAnalyses": 9,
