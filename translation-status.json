@@ -1,6 +1,13 @@
 {
-  "lastUpdated": "2026-04-13T09:00:00Z",
-  "pending": [],
+  "lastUpdated": "2026-04-13T14:00:00Z",
+  "pending": [
+    {
+      "articleDate": "2026-04-13",
+      "articleType": "government-propositions",
+      "sourceLangs": ["en", "sv"],
+      "targetLangs": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"]
+    }
+  ],
   "completed": [],
-  "note": "No articles generated - MCP gateway unavailable (0 tools). Analysis-only PR created."
+  "note": "EN/SV articles generated. Translation dispatch needed for remaining 12 languages."
 }
