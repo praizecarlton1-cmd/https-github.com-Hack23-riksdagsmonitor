@@ -11,5 +11,6 @@
   "analysisOnly": true,
   "mcpUnavailable": true,
   "dataSourceDate": "2026-04-09",
-  "analysisArtifacts": 21
+  "analysisArtifacts": 21,
+  "perDocAnalysesEnriched": true
 }
