@@ -1,14 +1,15 @@
 {
-  "last_run": "2026-04-13T00:00:00Z",
+  "last_run": "2026-04-13T12:00:00Z",
   "article_date": "2026-04-13",
   "article_type": "interpellations",
-  "languages": ["en", "sv"],
-  "documents_covered": ["HD10379","HD10380","HD10383","HD10384","HD10385","HD10386","HD10387","HD10388","HD10389","HD10390","HD10391","HD10392","HD10393","HD10394","HD10395","HD10396","HD10397","HD10398","HD10399","HD10400","HD10401","HD10402","HD10403","HD10404","HD10405","HD10406","HD10407","HD10408","HD10409","HD10410","HD10411","HD10412","HD10413","HD10414","HD10415","HD10416","HD10417","HD10418","HD10419","HD10420","HD10421","HD10422","HD10423","HD10424","HD10425","HD10426","HD10427","HD10428","HD10429","HD10430"],
-  "key_interpellations": [
-    {"dok_id": "HD10429", "frs": "2025/26:429", "topic": "Freedom of expression vs Prop 2025/26:133", "from": "Rashid Farivar (SD)", "to": "Gunnar Strömmer (M)"},
-    {"dok_id": "HD10430", "frs": "2025/26:430", "topic": "Mosque antisemitic hate speech", "from": "Richard Jomshof (SD)", "to": "Jakob Forssmed (KD)"}
-  ],
-  "analysis_depth": "deep",
+  "languages_generated": ["en", "sv"],
+  "documents_covered": ["HD10429", "HD10430"],
+  "frs_ids": ["2025/26:429", "2025/26:430"],
+  "riksmote": "2025/26",
   "quality_scores": {"en": 100, "sv": 100},
-  "workflow_run_id": "24360115786"
+  "word_counts": {"en": 1605, "sv": 1535},
+  "analysis_depth": "deep",
+  "force_generation": true,
+  "pr_branch": "news/content/2026-04-13/interpellations",
+  "workflow_run_id": 24366618766
 }
