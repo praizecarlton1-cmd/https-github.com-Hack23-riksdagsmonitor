@@ -4,22 +4,23 @@
   "article_date": "2026-04-13",
   "riksmote": "2025/26",
   "day_type": "weekday",
-  "articles_generated": ["en", "sv"],
-  "analysis_files": 8,
+  "articles_generated": [],
+  "analysis_files": 9,
   "documents_analyzed": 61,
-  "cross_referenced_types": ["propositions", "committeeReports", "motions", "interpellations", "realtime-1433"],
+  "cross_referenced_types": ["propositions", "committeeReports", "motions", "interpellations", "realtime-1433", "evening-analysis"],
   "key_topics": [
-    "Spring Budget Offensive (Prop. 100, 99, 236)",
-    "20 committee reports rejecting 404+ motions",
-    "Security-migration cluster",
-    "Climate-fiscal contradiction (MJU30 vs Prop. 236)",
-    "Gang crime penalties (Prop. 218)",
-    "NATO Finland deployment (Prop. 220)",
-    "SD interpellations (HD10429, HD10430)"
+    "Spring Budget Offensive (Prop. 100, 99, 236) — second-pass risk upgrade",
+    "Climate-fiscal contradiction upgraded to L4xI4=16",
+    "NU17 electricity market debate (Lakso MP vs Skalberg Karlsson M)",
+    "SD interpellations (HD10429, HD10430) due Apr 24-27",
+    "Opposition bloc formation (S-MP + C-V-MP)",
+    "Regional campaign tour (Carlson Värmland)"
   ],
   "significance_score": 8.5,
-  "branch": "news/content/2026-04-13/evening-analysis",
+  "branch": "news/content/2026-04-13/evening-analysis-2",
   "pr_created": true,
-  "mcp_status": "direct_url_only",
-  "completed_at": "2026-04-13T18:12:00Z"
+  "analysis_only": true,
+  "run_number": 2,
+  "mcp_status": "live",
+  "completed_at": "2026-04-13T18:38:00Z"
 }
