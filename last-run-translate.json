@@ -1,0 +1,20 @@
+{
+  "lastRun": "2026-04-13T15:05:18Z",
+  "articleDate": "2026-04-10",
+  "articleType": "committee-reports",
+  "translatedLanguages": ["he", "zh"],
+  "sourceLanguage": "en",
+  "filesCreated": [
+    "news/2026-04-10-committee-reports-he.html",
+    "news/2026-04-10-committee-reports-zh.html"
+  ],
+  "validationPassed": true,
+  "htmlhintClean": true,
+  "fileOwnershipValid": true,
+  "noEnglishLeakage": true,
+  "pendingTranslations": {
+    "2026-03-30-committee-reports": ["da","no","fi","de","fr","es","nl","ar","he","ja","ko","zh"],
+    "2026-03-17-committee-reports": ["da","no","fi","de","fr","es","nl","ar","he","ja","ko","zh"],
+    "2026-03-16-committee-reports": ["da","no","fi","de","fr","es","nl","ar","he","ja","ko","zh"]
+  }
+}
