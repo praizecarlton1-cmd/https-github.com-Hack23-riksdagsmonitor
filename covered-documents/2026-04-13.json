@@ -1,17 +1,9 @@
 {
   "date": "2026-04-13",
-  "evening-analysis": {
-    "generated_at": "2026-04-13T18:12:00Z",
-    "languages": ["en", "sv"],
-    "cross_referenced_dok_ids": [
-      "HD03100", "HD0399", "HD03236", "HD0398", "HD03101", "HD03241",
-      "HD03218", "HD03217", "HD03220",
-      "HD01UU6", "HD01SfU16", "HD01SfU31", "HD01SfU32", "HD01SfU36",
-      "HD01FöU8", "HD01FöU12", "HD01MJU30", "HD01NU18",
-      "HD01SoU16", "HD01SoU17",
-      "HD10429", "HD10430"
-    ],
-    "analysis_artifacts": 8,
-    "total_documents": 61
+  "interpellations": {
+    "dok_ids": ["HD10379","HD10380","HD10383","HD10384","HD10385","HD10386","HD10387","HD10388","HD10389","HD10390","HD10391","HD10392","HD10393","HD10394","HD10395","HD10396","HD10397","HD10398","HD10399","HD10400","HD10401","HD10402","HD10403","HD10404","HD10405","HD10406","HD10407","HD10408","HD10409","HD10410","HD10411","HD10412","HD10413","HD10414","HD10415","HD10416","HD10417","HD10418","HD10419","HD10420","HD10421","HD10422","HD10423","HD10424","HD10425","HD10426","HD10427","HD10428","HD10429","HD10430"],
+    "count": 52,
+    "focus": ["HD10429", "HD10430"],
+    "parties": {"S": 11, "SD": 2, "V": 2}
   }
 }

@@ -1,13 +1,11 @@
 {
-  "lastUpdated": "2026-04-13T14:55:00Z",
-  "pending": [
-    {
-      "articleDate": "2026-04-13",
-      "articleType": "committee-reports",
-      "sourceLangs": ["en", "sv"],
-      "targetLangs": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"]
+  "last_updated": "2026-04-13T00:00:00Z",
+  "articles": {
+    "2026-04-13-interpellation-debates": {
+      "source": "en",
+      "generated": ["en", "sv"],
+      "pending": ["da", "nb", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
+      "date": "2026-04-13"
     }
-  ],
-  "completed": [],
-  "note": "EN/SV articles generated and SV enhanced. Translation dispatch needed for remaining 12 languages."
+  }
 }
