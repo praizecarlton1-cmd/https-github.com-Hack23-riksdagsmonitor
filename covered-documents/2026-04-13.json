@@ -1,8 +1,16 @@
 {
   "date": "2026-04-13",
-  "propositions": ["HD03214", "HD03216", "HD03228", "HD03235", "HD03114"],
+  "committeeReports": [
+    "HD01SfU31", "HD01SfU36", "HD01SfU32", "HD01UbU31", "HD01UU6",
+    "HD01TU15", "HD01SfU16", "HD01FöU8", "HD01CU23", "HD01NU18",
+    "HD01FöU12", "HD01JuU15", "HD01SoU17", "HD01SoU16", "HD01SfU18",
+    "HD01FöU11", "HD01MJU18", "HD01AU12", "HD01AU11", "HD01MJU30"
+  ],
   "analysisOnly": true,
-  "mcpUnavailable": true,
+  "mcpGatewayUnavailable": true,
   "dataSourceDate": "2026-04-10",
-  "analysisArtifacts": 19
+  "analysisArtifacts": 35,
+  "perDocAnalyses": 6,
+  "batchAnalyses": 9,
+  "dataFiles": 20
 }

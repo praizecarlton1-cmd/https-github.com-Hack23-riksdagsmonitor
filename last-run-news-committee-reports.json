@@ -1,28 +1,34 @@
 {
-  "lastRun": "2026-04-13T05:40:00Z",
+  "lastRun": "2026-04-13T07:10:00Z",
   "articleDate": "2026-04-13",
   "articlesGenerated": [],
-  "documentsAnalyzed": 6,
+  "documentsAnalyzed": 20,
   "keyDocuments": [
-    "HD01UU6",
     "HD01SfU16",
+    "HD01MJU30",
+    "HD01UU6",
+    "HD01FöU12",
     "HD01FöU8",
-    "HD01TU15",
-    "HD01CU23",
-    "HD01UbU31"
+    "HD01SfU31",
+    "HD01NU18",
+    "HD01SoU16",
+    "HD01SoU17",
+    "HD01JuU15"
   ],
   "qualityScore": 0,
   "riksmote": "2025/26",
-  "dataFreshness": "2026-04-09",
+  "dataFreshness": "2026-04-10",
   "topFindings": [
-    "UU6 security policy NATO integration 7/10",
-    "SfU16 migration Tido Agreement 6/10",
-    "FöU8 defence personnel bottleneck 5/10"
+    "Security-migration cluster: 404 motions rejected",
+    "MJU30 climate policy realignment breaks 2017 consensus",
+    "FöU8 defence personnel bottleneck 98 proposals rejected",
+    "SoU16+SoU17 healthcare impasse 348 motions rejected",
+    "NU18 renewables permitting EU directive July 2026"
   ],
   "translationPending": false,
-  "mcpStatus": "unavailable - 0 tools registered after 5 retries",
+  "mcpStatus": "gateway 0 tools after 5 retries; direct endpoint OK via curl",
   "analysisOnly": true,
-  "lookbackDate": "2026-04-10",
-  "dataSourceDate": "2026-04-09",
-  "analysisArtifacts": 21
+  "dataSourceDate": "2026-04-10",
+  "analysisArtifacts": 35,
+  "perDocAnalyses": ["HD01UU6", "HD01SfU16", "HD01FöU8", "HD01FöU12", "HD01NU18", "HD01MJU30"]
 }

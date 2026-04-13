@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-04-13T06:22:00Z",
-  "propositions": {
+  "lastUpdated": "2026-04-13T07:10:00Z",
+  "committeeReports": {
     "2026-04-13": {
       "status": "no-articles",
-      "reason": "MCP gateway unavailable - analysis only",
+      "reason": "MCP gateway 0 tools - analysis only PR",
       "translationNeeded": false
     }
   }
