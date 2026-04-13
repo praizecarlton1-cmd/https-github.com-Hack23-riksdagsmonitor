@@ -1,17 +1,16 @@
 {
   "date": "2026-04-13",
-  "motions": [
-    "HD024075", "HD024074", "HD024073", "HD024072", "HD024071",
-    "HD024070", "HD024069", "HD024068", "HD024067", "HD024063",
-    "HD024057", "HD024056", "HD024045", "HD024037", "HD024032",
-    "HD024021", "HD024015", "HD024012", "HD024007"
+  "committeeReports": [
+    "HD01SfU16", "HD01MJU30", "HD01UU6", "HD01FöU12", "HD01FöU8",
+    "HD01SfU31", "HD01SfU32", "HD01SfU36", "HD01NU18", "HD01SoU16",
+    "HD01SoU17", "HD01JuU15", "HD01SfU18", "HD01FöU11", "HD01AU12",
+    "HD01AU11", "HD01CU23", "HD01TU15", "HD01MJU18", "HD01UbU31"
   ],
   "analysisOnly": true,
   "mcpGatewayUnavailable": true,
-  "dataSourceDate": "2026-04-13",
-  "analysisArtifacts": 33,
-  "perDocAnalyses": 5,
+  "dataSourceDate": "2026-04-10",
+  "analysisArtifacts": 49,
+  "perDocAnalyses": 20,
   "batchAnalyses": 9,
-  "dataFiles": 19,
-  "newSinceLastRun": ["HD024075", "HD024021", "HD024057", "HD024015", "HD024056"]
+  "dataFiles": 20
 }
