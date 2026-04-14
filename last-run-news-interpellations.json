@@ -1,17 +1,20 @@
 {
-  "last_run": "2026-04-13T12:00:00Z",
-  "article_date": "2026-04-13",
+  "last_run": "2026-04-14T07:10:00Z",
+  "article_date": "2026-04-14",
   "article_type": "interpellations",
   "languages": ["en", "sv"],
   "articles_generated": 2,
-  "documents_analyzed": ["HD10429", "HD10430"],
+  "documents_analyzed": ["HD10428", "HD10427", "HD10426", "HD10425", "HD10424", "HD10423", "HD10422", "HD10421", "HD10420", "HD10416"],
   "analysis_depth": "deep",
   "quality_scores": {"en": 100, "sv": 100},
   "key_findings": [
-    "SD challenges coalition partners M and KD via interpellations",
-    "HD10429: Farivar (SD) vs Strömmer (M) on prop 2025/26:133 demonstration restrictions",
-    "HD10430: Jomshof (SD) vs Forssmed (KD) on mosque hate speech in Kristianstad",
-    "Response deadline: April 24, 2026"
+    "S coordinated 8 interpellations targeting 6 ministers in 12 days",
+    "Carlson (KD) most-targeted minister with 5 pending interpellations",
+    "HD10426: Muranovic (S) vs Malmer Stenergard (M) on Israel death penalty — significance 8/10",
+    "HD10423: Lindh (S) vs Slottner (KD) on social dumping — cancelled investigation exposed",
+    "HD10422+HD10421: Redar (S) dual-minister integration attack (Britz L + Svantesson M)",
+    "V disability rights campaign: Awad files 3 interpellations (HD10411, HD10412, HD10416)",
+    "Response deadlines cluster April 21-30, creating sustained pre-election pressure"
   ],
-  "workflow_run_id": "24368913346"
+  "workflow_run_id": "24385557715"
 }
