@@ -1,1 +1,11 @@
-{"pending_translations":[{"article_date":"2026-04-13","article_type":"month-ahead","source_language":"en","target_languages":["da","no","fi","de","fr","es","nl","ar","he","ja","ko","zh"],"priority":"normal","created_at":"2026-04-13T23:35:00Z"}]}
+{
+  "lastUpdate": "2026-04-14",
+  "pendingTranslation": {
+    "committee-reports": {
+      "date": "2026-04-14",
+      "sourceLanguages": ["en", "sv"],
+      "targetLanguages": ["da", "nb", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
+      "status": "pending"
+    }
+  }
+}
