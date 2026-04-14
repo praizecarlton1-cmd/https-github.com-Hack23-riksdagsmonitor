@@ -1,7 +1,9 @@
 {
   "date": "2026-04-14",
-  "articleType": "committee-reports",
-  "coveredDokIds": ["HD01UFöU3", "HD01KU44", "HD01FiU48", "HD01SfU31", "HD01SfU36", "HD01SfU32", "HD01SfU16", "HD01UbU31", "HD01UU6", "HD01TU15"],
-  "newDokIds": ["HD01UFöU3", "HD01KU44", "HD01FiU48"],
-  "previouslyCovered": ["HD01SfU31", "HD01SfU36", "HD01SfU32", "HD01SfU16", "HD01UbU31", "HD01UU6", "HD01TU15"]
+  "workflows": {
+    "propositions": {
+      "dok_ids": ["HD03100", "HD0399", "HD03236", "HD03101", "HD0398", "HD03241"],
+      "generated_at": "2026-04-14T06:25:00Z"
+    }
+  }
 }

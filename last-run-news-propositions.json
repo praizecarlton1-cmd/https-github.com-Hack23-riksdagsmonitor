@@ -1,19 +1,18 @@
 {
-  "lastRunDate": "2026-04-13",
-  "articleDate": "2026-04-13",
+  "lastRunDate": "2026-04-14",
+  "articleDate": "2026-04-14",
   "articlesGenerated": ["en", "sv"],
-  "documentsAnalyzed": ["HD03100", "HD0399", "HD03236", "HD03218", "HD03220", "HD03217", "HD0398", "HD03101", "HD03241", "HD03219"],
-  "documentCount": 10,
+  "documentsAnalyzed": ["HD03100", "HD0399", "HD03236", "HD03101", "HD0398", "HD03241"],
+  "documentCount": 6,
   "qualityScore": 100,
-  "wordCounts": {"en": 3742, "sv": 2622},
+  "wordCounts": {"en": 2945, "sv": 1805},
   "aiMarkersRemaining": 0,
   "bannedPatterns": 0,
   "htmlhintErrors": 0,
-  "significanceScores": {"HD03100": 10, "HD0399": 9, "HD03236": 9, "HD03218": 8, "HD03220": 8, "HD03217": 7, "HD0398": 6, "HD03101": 6, "HD03241": 6, "HD03219": 5},
-  "branchName": "news/content/2026-04-13/propositions",
+  "significanceScores": {"HD03100": 10, "HD0399": 9, "HD03236": 9, "HD03101": 7, "HD0398": 6, "HD03241": 5},
+  "branchName": "news/content/2026-04-14/propositions",
   "riksmote": "2025/26",
   "status": "articles-generated",
-  "note": "MCP gateway broken but articles generated via local MCP proxy (curl-fetched data served locally). Full AI analysis-driven content with unique per-proposition Why It Matters sections.",
   "dataSourceDate": "2026-04-13",
-  "mcpGatewayError": "gateway returns 0 tools; local proxy used as workaround"
+  "note": "Spring fiscal package: vårproposition, VÄB, extra budget fuel tax cuts. All 6 from Finansdepartementet. Deep AI analysis with SWOT, risk, stakeholder, threat analysis."
 }
