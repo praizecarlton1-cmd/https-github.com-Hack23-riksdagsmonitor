@@ -1,11 +1,10 @@
 {
-  "lastUpdate": "2026-04-14",
-  "pendingTranslation": {
-    "committee-reports": {
-      "date": "2026-04-14",
-      "sourceLanguages": ["en", "sv"],
-      "targetLanguages": ["da", "nb", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
-      "status": "pending"
-    }
-  }
+  "last_run": "2026-04-14T11:31:03Z",
+  "workflow": "news-translate",
+  "article_date": "2026-04-14",
+  "article_type": "committee-reports",
+  "languages_completed": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
+  "status": "pr_created",
+  "notes": "All 12 languages translated. HTMLHint passed. FR had tag-pair error fixed manually.",
+  "remaining_types_for_2026-04-14": ["government-propositions", "interpellation-debates", "opposition-motions"]
 }
