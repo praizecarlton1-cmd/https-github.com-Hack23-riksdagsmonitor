@@ -1,0 +1,11 @@
+{
+  "last_run": "2026-04-14",
+  "last_translated_article": "2026-04-13-government-propositions",
+  "languages_completed": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
+  "method": "python-bulk-translation",
+  "validation": {
+    "htmlhint": "pass",
+    "file_ownership": "pass"
+  },
+  "notes": "Cascading fallback: today (2026-04-14) had no sources, fell back to 2026-04-13 article"
+}
