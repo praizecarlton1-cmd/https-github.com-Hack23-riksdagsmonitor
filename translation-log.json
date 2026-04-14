@@ -1,0 +1,9 @@
+{
+  "last_run": "2026-04-14T07:31:00Z",
+  "article": "2026-04-13-breaking-1433",
+  "languages_completed": ["da", "fi", "fr", "he"],
+  "method": "cascading-fallback-phase2",
+  "reason": "TODAY_DEFERRED=true, no motions articles in 30 days, translated most recent article missing languages",
+  "remaining_untranslated": "none for this article - all 14 languages now covered",
+  "all_existing_langs": ["ar", "da", "de", "en", "es", "fi", "fr", "he", "ja", "ko", "nl", "no", "sv", "zh"]
+}
