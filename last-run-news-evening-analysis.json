@@ -3,23 +3,24 @@
   "last_run_date": "2026-04-14",
   "article_date": "2026-04-14",
   "riksmote": "2025/26",
-  "languages": ["en", "sv"],
-  "articles_generated": 2,
+  "languages": [],
+  "articles_generated": 0,
   "analysis_artifacts": 43,
   "documents_analyzed": 17,
-  "cross_referenced_documents": 83,
+  "cross_referenced_documents": 100,
   "significance_score": 9.0,
   "key_topics": [
-    "8-proposition legislative day",
-    "Energy transformation triptych (Props 238-240)",
-    "Emergency fuel tax cuts FiU48",
-    "NATO deployment 1200 troops UFöU3",
-    "S interpellation offensive vs 7 ministers",
-    "Carlson (KD) targeted with 5 interpellations"
+    "Debate-enriched analysis iteration 2",
+    "Britz (L) 4-interpellation pressure",
+    "Integration debate: Redar (S) vs Britz (L)",
+    "Climate challenge: Luhr (MP) vs Britz (L)",
+    "Healthcare: Carlsson (S) vs Lann (KD)",
+    "LGBTQI rights: Lasses (C) Ip 431"
   ],
-  "coverage_depth": "standard",
+  "coverage_depth": "deep",
   "analysis_depth": "deep",
   "day_type": "weekday",
-  "run_id": 24410505038,
-  "timestamp": "2026-04-14T16:40:00Z"
+  "run_id": 24415766942,
+  "timestamp": "2026-04-14T18:37:00Z",
+  "note": "Analysis-only run (articles existed from run 24410505038)"
 }
