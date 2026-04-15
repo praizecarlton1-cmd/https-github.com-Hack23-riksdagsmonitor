@@ -1,22 +1,22 @@
 {
-  "lastRun": "2026-04-15T07:30:00Z",
-  "articleDate": "2026-04-15",
+  "lastRun": "2026-04-13T07:45:00Z",
+  "articleDate": "2026-04-13",
   "riksmote": "2025/26",
-  "documentsAnalyzed": 24,
+  "documentsAnalyzed": 19,
   "documentsDeep": [
-    "HD024077", "HD024076", "HD024075", "HD024074", "HD024073",
-    "HD024072", "HD024071", "HD024070", "HD024069", "HD024068",
-    "HD024067", "HD024066", "HD024065", "HD024064", "HD024063",
-    "HD024062", "HD024061", "HD024060", "HD024059", "HD024058",
-    "HD024049", "HD024039", "HD024038", "HD024010"
+    "HD024075", "HD024074", "HD024073", "HD024072", "HD024071",
+    "HD024070", "HD024069", "HD024068", "HD024067", "HD024063",
+    "HD024057", "HD024056", "HD024045", "HD024037", "HD024032",
+    "HD024021", "HD024015", "HD024012", "HD024007"
   ],
-  "articlesGenerated": 2,
+  "articlesGenerated": 0,
   "articleSkipped": false,
-  "languages": ["en", "sv"],
-  "analysisOnly": false,
-  "perFileAnalysesCompleted": 1,
+  "articleSkipReason": "MCP gateway tool routing unavailable — generate-news-enhanced.ts failed",
+  "languages": [],
+  "analysisOnly": true,
+  "perFileAnalysesCompleted": 5,
   "batchFilesEnriched": ["synthesis-summary", "swot-analysis", "risk-assessment", "significance-scoring", "threat-analysis", "stakeholder-perspectives", "classification-results", "cross-reference-map", "data-download-manifest"],
-  "keyFindings": "24 motions analyzed. MP leads 14/24 (58%). V immigration focus (mot.4077+4076). Cross-party Sida critique (V+C+MP on skr.226). CU overload with 6 housing motions. MP-V justice alignment on prop.227.",
-  "translationDispatched": true,
-  "mcpGatewayStatus": "operational"
+  "keyFindings": "19 motions analyzed (5 new). MP leads 8/19 (42%). S-MP competition policy bloc (mot.4015+4057 vs prop.203). C-V-MP Sida audit cluster (mot.4070-4072). Education battleground S+MP in UbU. S targets alcohol deregulation wedge.",
+  "translationDispatched": false,
+  "mcpGatewayStatus": "tools_unavailable"
 }
