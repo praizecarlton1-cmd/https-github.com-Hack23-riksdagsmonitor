@@ -1,17 +1,20 @@
 {
-  "lastRunDate": "2026-04-14",
-  "articleDate": "2026-04-14",
+  "lastRunDate": "2026-04-15",
+  "articleDate": "2026-04-15",
   "articlesGenerated": ["en", "sv"],
-  "documentsAnalyzed": 3,
-  "newDokIds": ["HD01UFöU3", "HD01KU44", "HD01FiU48"],
+  "documentsAnalyzed": 6,
+  "newDokIds": ["HD01TU22", "HD01TU21", "HD01FöU22", "HD01TU17", "HD01SfU22", "HD01TU19"],
   "totalReportsInArticle": 10,
   "riksmote": "2025/26",
   "analysisDepth": "deep",
   "keyFindings": {
-    "FiU48": "Emergency budget: fuel tax cuts to EU minimums, fast-tracked April 22",
-    "UFöU3": "NATO eFP Finland: 1200 troops through Dec 2026",
-    "KU44": "Procedural postponement"
+    "TU21": "State e-ID and EU Digital Identity Wallet — significance 7/10",
+    "TU17": "Anti-fraud telecom rules (Prop 233) — significance 6/10",
+    "SfU22": "Immigration enforcement inhibition replacing permits — significance 5/10",
+    "TU19": "Municipal port operations law (Prop 234) — significance 4/10",
+    "TU22": "Tachograph manipulation measures (EU regulation) — significance 4/10",
+    "FöU22": "Defence report (title unavailable) — significance 2/10"
   },
-  "prBranch": "news/content/2026-04-14/committee-reports",
-  "workflowRunId": "24381089465"
+  "prBranch": "news/content/2026-04-15/committee-reports",
+  "workflowRunId": "24436523958"
 }
