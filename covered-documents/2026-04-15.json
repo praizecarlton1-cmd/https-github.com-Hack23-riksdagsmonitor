@@ -1,13 +1,47 @@
 {
   "date": "2026-04-15",
   "propositions": {
-    "coveredDokIds": ["HD03240", "HD03239", "HD03238", "HD03237", "HD03245", "HD03233", "HD03243", "HD03234"],
+    "coveredDokIds": [
+      "HD03240",
+      "HD03239",
+      "HD03238",
+      "HD03237",
+      "HD03245",
+      "HD03233",
+      "HD03243",
+      "HD03234"
+    ],
     "sourceDate": "2026-04-14",
-    "generatedLanguages": ["en", "sv"]
+    "generatedLanguages": [
+      "en",
+      "sv"
+    ]
   },
   "committee-reports": {
-    "coveredDokIds": ["HD01TU22", "HD01TU21", "HD01FöU22", "HD01TU17", "HD01SfU22", "HD01TU19"],
+    "coveredDokIds": [
+      "HD01TU22",
+      "HD01TU21",
+      "HD01F\u00f6U22",
+      "HD01TU17",
+      "HD01SfU22",
+      "HD01TU19"
+    ],
     "sourceDate": "2026-04-14",
-    "generatedLanguages": ["en", "sv"]
+    "generatedLanguages": [
+      "en",
+      "sv"
+    ]
+  },
+  "interpellations": {
+    "dok_ids": [
+      "HD10431",
+      "HD10430",
+      "HD10429"
+    ],
+    "articles": [
+      "en",
+      "sv"
+    ],
+    "timestamp": "2026-04-15T12:00:00Z"
   }
 }
