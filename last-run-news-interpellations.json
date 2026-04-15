@@ -1,14 +1,20 @@
 {
-  "last_run": "2026-04-15T12:00:00Z",
-  "article_date": "2026-04-15",
+  "last_run": "2026-04-14T07:10:00Z",
+  "article_date": "2026-04-14",
   "article_type": "interpellations",
-  "riksmote": "2025/26",
-  "articles_generated": ["en", "sv"],
-  "documents_covered": ["HD10431", "HD10430", "HD10429"],
-  "dok_id_range": "HD10431-HD10429",
-  "key_findings": "SD files 67% of new interpellations challenging own coalition partners on free speech and hate speech; intra-government tension signals ahead of Election 2026",
-  "ministers_targeted": ["Benjamin Dousa (M)", "Gunnar Strömmer (M)"],
+  "languages": ["en", "sv"],
+  "articles_generated": 2,
+  "documents_analyzed": ["HD10428", "HD10427", "HD10426", "HD10425", "HD10424", "HD10423", "HD10422", "HD10421", "HD10420", "HD10416"],
   "analysis_depth": "deep",
   "quality_scores": {"en": 100, "sv": 100},
-  "pr_branch": "news/content/2026-04-15/interpellations"
+  "key_findings": [
+    "S coordinated 8 interpellations targeting 6 ministers in 12 days",
+    "Carlson (KD) most-targeted minister with 5 pending interpellations",
+    "HD10426: Muranovic (S) vs Malmer Stenergard (M) on Israel death penalty — significance 8/10",
+    "HD10423: Lindh (S) vs Slottner (KD) on social dumping — cancelled investigation exposed",
+    "HD10422+HD10421: Redar (S) dual-minister integration attack (Britz L + Svantesson M)",
+    "V disability rights campaign: Awad files 3 interpellations (HD10411, HD10412, HD10416)",
+    "Response deadlines cluster April 21-30, creating sustained pre-election pressure"
+  ],
+  "workflow_run_id": "24385557715"
 }
