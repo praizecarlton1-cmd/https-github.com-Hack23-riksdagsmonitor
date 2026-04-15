@@ -1,0 +1,12 @@
+{
+  "lastRunDate": "2026-04-15",
+  "lastRunTimestamp": "2026-04-15T10:23:00Z",
+  "articleTypes": ["deep-inspection"],
+  "articlesGenerated": 2,
+  "languages": ["en", "sv"],
+  "focusTopic": "cyber security, cyber threat",
+  "analysisDepth": "comprehensive",
+  "keyDocuments": ["HD03214", "HD01UU6", "HD01NU17", "HD01FöU8"],
+  "qualityScores": {"en": 86, "sv": 83},
+  "branchName": "news/content/2026-04-15/deep-inspection"
+}
