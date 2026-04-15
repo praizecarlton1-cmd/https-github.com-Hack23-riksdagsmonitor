@@ -1,16 +1,18 @@
 {
-  "last_run": "2026-04-14T19:48:33Z",
-  "article_date": "2026-04-14",
-  "article_type": "committee-reports",
-  "languages_completed": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko"],
-  "languages_pending": [],
-  "validation": {
-    "htmlhint_errors": 0,
-    "english_leakage": false,
-    "file_ownership": "pass",
-    "lang_attributes": "pass",
-    "rtl_support": "pass"
-  },
-  "remaining_types_for_today": ["evening-analysis", "government-propositions", "interpellation-debates", "opposition-motions"],
-  "notes": "committee-reports fully translated (11 langs). 4 other article types from 2026-04-14 still need translations."
+  "last_updated": "2026-04-15",
+  "backlog": {
+    "2026-04-14": {
+      "committee-reports": {
+        "completed": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko"],
+        "missing": ["zh"],
+        "note": "ar/he/ja/ko committed locally on news/translate/2026-04-14/committee-reports but safeoutputs session expired — work lost, must redo"
+      }
+    },
+    "2026-04-13": {
+      "committee-reports": {
+        "completed": ["da", "no", "fi", "de", "fr", "es", "nl"],
+        "missing": ["ar", "he", "ja", "ko", "zh"]
+      }
+    }
+  }
 }
