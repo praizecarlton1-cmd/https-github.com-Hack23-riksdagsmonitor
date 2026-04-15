@@ -1,18 +1,18 @@
 {
-  "lastRunDate": "2026-04-14",
-  "articleDate": "2026-04-14",
+  "lastRunDate": "2026-04-15",
+  "articleDate": "2026-04-15",
   "articlesGenerated": ["en", "sv"],
-  "documentsAnalyzed": ["HD03100", "HD0399", "HD03236", "HD03101", "HD0398", "HD03241"],
-  "documentCount": 6,
+  "documentsAnalyzed": ["HD03240", "HD03239", "HD03238", "HD03237", "HD03245", "HD03233", "HD03243", "HD03234"],
+  "documentCount": 8,
   "qualityScore": 100,
-  "wordCounts": {"en": 2945, "sv": 1805},
+  "wordCounts": {"en": 2918, "sv": 1068},
   "aiMarkersRemaining": 0,
   "bannedPatterns": 0,
   "htmlhintErrors": 0,
-  "significanceScores": {"HD03100": 10, "HD0399": 9, "HD03236": 9, "HD03101": 7, "HD0398": 6, "HD03241": 5},
-  "branchName": "news/content/2026-04-14/propositions",
+  "significanceScores": {"HD03240": 9, "HD03239": 8, "HD03237": 8, "HD03238": 8, "HD03245": 7, "HD03233": 7, "HD03243": 6, "HD03234": 6},
+  "branchName": "news/content/2026-04-15/propositions",
   "riksmote": "2025/26",
   "status": "articles-generated",
-  "dataSourceDate": "2026-04-13",
-  "note": "Spring fiscal package: vårproposition, VÄB, extra budget fuel tax cuts. All 6 from Finansdepartementet. Deep AI analysis with SWOT, risk, stakeholder, threat analysis."
+  "dataSourceDate": "2026-04-14",
+  "note": "Energy triple reform (electricity laws, wind power revenue, environmental authority), paid police education, anti-fraud rules, tonnage tax, municipal ports, national anti-violence strategy. All AI_MUST_REPLACE markers replaced with deep analysis."
 }

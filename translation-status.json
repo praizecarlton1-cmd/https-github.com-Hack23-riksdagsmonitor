@@ -1,18 +1,11 @@
 {
-  "last_updated": "2026-04-15",
-  "backlog": {
-    "2026-04-14": {
-      "committee-reports": {
-        "completed": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko"],
-        "missing": ["zh"],
-        "note": "ar/he/ja/ko committed locally on news/translate/2026-04-14/committee-reports but safeoutputs session expired — work lost, must redo"
-      }
-    },
-    "2026-04-13": {
-      "committee-reports": {
-        "completed": ["da", "no", "fi", "de", "fr", "es", "nl"],
-        "missing": ["ar", "he", "ja", "ko", "zh"]
-      }
+  "lastUpdated": "2026-04-15T06:30:00Z",
+  "pendingTranslation": {
+    "2026-04-15-government-propositions": {
+      "sourceLanguages": ["en", "sv"],
+      "targetLanguages": ["da", "no", "fi", "de", "fr", "es", "nl", "ar", "he", "ja", "ko", "zh"],
+      "status": "pending",
+      "articleType": "propositions"
     }
   }
 }
