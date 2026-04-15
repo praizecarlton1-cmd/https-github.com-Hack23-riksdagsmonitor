@@ -21,7 +21,7 @@
     "coveredDokIds": [
       "HD01TU22",
       "HD01TU21",
-      "HD01F\u00f6U22",
+      "HD01FöU22",
       "HD01TU17",
       "HD01SfU22",
       "HD01TU19"
@@ -58,6 +58,19 @@
       "HD024039",
       "HD024038",
       "HD024010"
+    ],
+    "sourceDate": "2026-04-15",
+    "generatedLanguages": [
+      "en",
+      "sv"
+    ]
+  },
+  "breaking": {
+    "coveredDokIds": [
+      "HD024078",
+      "HD024079",
+      "HD024080",
+      "HD024081"
     ],
     "sourceDate": "2026-04-15",
     "generatedLanguages": [
