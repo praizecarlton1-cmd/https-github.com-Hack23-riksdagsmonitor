@@ -1,9 +1,92 @@
 {
   "date": "2026-04-15",
-  "deep-inspection": {
-    "docIds": ["HD03214", "HD01UU6", "HD01NU17", "HD01FöU8"],
-    "focusTopic": "cyber security, cyber threat",
-    "articles": ["en", "sv"],
-    "analysisDepth": "comprehensive"
+  "propositions": {
+    "coveredDokIds": [
+      "HD03240",
+      "HD03239",
+      "HD03238",
+      "HD03237",
+      "HD03245",
+      "HD03233",
+      "HD03243",
+      "HD03234"
+    ],
+    "sourceDate": "2026-04-14",
+    "generatedLanguages": [
+      "en",
+      "sv"
+    ]
+  },
+  "committee-reports": {
+    "coveredDokIds": [
+      "HD01TU22",
+      "HD01TU21",
+      "HD01F\u00f6U22",
+      "HD01TU17",
+      "HD01SfU22",
+      "HD01TU19"
+    ],
+    "sourceDate": "2026-04-14",
+    "generatedLanguages": [
+      "en",
+      "sv"
+    ]
+  },
+  "motions": {
+    "coveredDokIds": [
+      "HD024077",
+      "HD024076",
+      "HD024075",
+      "HD024074",
+      "HD024073",
+      "HD024072",
+      "HD024071",
+      "HD024070",
+      "HD024069",
+      "HD024068",
+      "HD024067",
+      "HD024066",
+      "HD024065",
+      "HD024064",
+      "HD024063",
+      "HD024062",
+      "HD024061",
+      "HD024060",
+      "HD024059",
+      "HD024058",
+      "HD024049",
+      "HD024039",
+      "HD024038",
+      "HD024010"
+    ],
+    "sourceDate": "2026-04-15",
+    "generatedLanguages": [
+      "en",
+      "sv"
+    ]
+  },
+  "breaking": {
+    "coveredDokIds": [
+      "HD024078",
+      "HD024079",
+      "HD024080",
+      "HD024081"
+    ],
+    "sourceDate": "2026-04-15",
+    "generatedLanguages": [
+      "en",
+      "sv"
+    ]
+  },
+  "realtime-1029": {
+    "timestamp": "2026-04-15T10:29:00Z",
+    "dok_ids": [
+      "HD024078",
+      "HD024079",
+      "HD024080",
+      "HD024081"
+    ],
+    "result": "analysis-only",
+    "severity": 6
   }
 }
