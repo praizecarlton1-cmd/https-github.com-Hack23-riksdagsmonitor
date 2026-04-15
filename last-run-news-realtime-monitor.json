@@ -1,14 +1,18 @@
 {
-  "last_run": "2026-04-15T10:29:00Z",
+  "last_run": "2026-04-15T09:54:00Z",
   "article_date": "2026-04-15",
-  "article_type": "realtime-1029",
-  "result": "analysis-only-pr",
-  "max_severity": 6,
-  "severity_tier": "MEDIUM",
-  "documents_analyzed": ["HD024078", "HD024079", "HD024080", "HD024081"],
-  "key_findings": "S coordinated 4-motion legislative offensive across JuU/CU/SfU/SoU. Escalation ladder from constructive to full rejection. Healthcare motion (HD024081) strongest with remiss majority backing. SD parallel oversight campaign via 8 written questions.",
-  "analysis_files": 17,
-  "articles_generated": 0,
-  "pr_branch": "news/analysis/2026-04-15/realtime-1029",
-  "previous_run": "2026-04-15T09:54:00Z"
+  "hhmm": "0954",
+  "article_type": "realtime-0954",
+  "result": "articles_generated",
+  "articles": [
+    "news/2026-04-15-breaking-onsdag-den-15-april-2026-en.html",
+    "news/2026-04-15-breaking-onsdag-den-15-april-2026-sv.html"
+  ],
+  "analysis_files": 13,
+  "dok_ids_covered": ["HD024078", "HD024079", "HD024080", "HD024081"],
+  "classification": "MEDIUM",
+  "severity": 6,
+  "confidence": "HIGH",
+  "key_finding": "S coordinated counter-offensive: 4 simultaneous motions targeting government propositions on asylum, crime victims, settlement, and healthcare",
+  "pr_branch": "news/content/2026-04-15/breaking"
 }
